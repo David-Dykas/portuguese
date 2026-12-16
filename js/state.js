@@ -11,7 +11,8 @@ export function daysDone(state) { return new Set(state.done).size; }
 
 function valid(s) {
   return s && s.v === 1 && Number.isInteger(s.day) && s.day >= 1 &&
-    s.cards && typeof s.cards === 'object' && !Array.isArray(s.cards) && Array.isArray(s.done);
+    s.cards && typeof s.cards === 'object' && !Array.isArray(s.cards) && Array.isArray(s.done) &&
+    Object.values(s.cards).every(c => c && Number.isInteger(c.box) && typeof c.due === 'string');
 }
 
 export function exportCode(state) {

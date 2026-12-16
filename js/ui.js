@@ -1,9 +1,9 @@
 // Screens: home, reviews, new words, quiz, sentences, done, progress.
 import { parseWords } from './words.js';
 import { checkTyped, checkSpoken } from './check.js';
-import { grade, today, addDays } from './srs.js';
+import { grade, today } from './srs.js';
 import { load, save, finishSession, daysDone, exportCode, importCode } from './state.js';
-import { buildSession, completeNewDay, exerciseFor } from './session.js';
+import { buildSession, completeNewDay, exerciseFor, answersFor, seedNewCard, gapText } from './session.js';
 import { canListen, hasPtVoice, speak, listen } from './speech.js';
 
 const app = document.getElementById('app');
@@ -23,7 +23,7 @@ function h(tag, props = {}, ...kids) {
 }
 const show = (...kids) => { app.replaceChildren(...kids.flat(Infinity).filter(k => k != null && k !== false)); window.scrollTo(0, 0); };
 const persist = () => save(store, state);
-const learned = () => Object.values(state.cards).filter(c => c.box >= 1).length;
+const learned = () => Object.keys(state.cards).length;
 const doneToday = () => state.done.includes(today());
 
 function playBtn(text) {
@@ -43,13 +43,19 @@ function micBtn(target, out, onResult) {
       out.className = ok ? 'ok' : 'no';
       onResult(ok);
     } catch (e) {
-      out.textContent = e.message === 'not-allowed' ? 'Mic blocked: allow the microphone for this site.' : 'Did not catch that, try again.';
       out.className = 'no';
-      if (e.message === 'not-allowed') onResult(null);
+      if (e.message === 'no-speech') { out.textContent = 'Did not catch that.'; onResult(false); }
+      else {
+        out.textContent = e.message === 'not-allowed' ? 'Mic blocked: allow the microphone for this site.' : `The mic is not working here (${e.message}).`;
+        onResult(null);
+      }
     } finally { b.classList.remove('on'); }
   };
   return b;
 }
+
+const skipBtn = onclick => h('button', { class: 'link', onclick }, "Can't speak now");
+const targets = w => [...new Set([w.pt, ...answersFor(w, words)])];
 
 function notices() {
   const n = [];
@@ -85,8 +91,8 @@ function home() {
 async function run(s) {
   if (s.reviews.length) await reviews(s.reviews);
   if (s.newWords.length) {
-    const flagged = await newWords(s.newWords);
-    await quiz(s.newWords, flagged);
+    await newWords(s.newWords);
+    await quiz(s.newWords);
     state = completeNewDay(state, today());
   } else state = finishSession(state, today());
   persist();
@@ -106,7 +112,8 @@ function typedCard(prompt, target, onAnswer, { reviewRules = true } = {}) {
     if (answered) return onAnswer.next();
     const r = checkTyped(input.value, target);
     const right = r === 'right' || (reviewRules && r === 'accent');
-    out.textContent = r === 'right' ? 'Correct.' : r === 'accent' ? `Nearly: watch the accent, it is "${target}".` : `It is "${target}".`;
+    const main = [].concat(target)[0];
+    out.textContent = r === 'right' ? 'Correct.' : r === 'accent' ? `Nearly: watch the accent, it is "${main}".` : `It is "${main}".`;
     out.className = right ? 'ok' : 'no';
     answered = true; btn.textContent = 'Next';
     onAnswer.result(right);
@@ -130,19 +137,25 @@ async function reviews(list) {
         let tries = 0;
         const nextBtn = h('button', { class: 'go', onclick: next }, 'Next');
         nextBtn.hidden = true;
-        const finish = right => { record(right); nextBtn.hidden = false; if (!right) out.textContent += ` It is "${w.pt}".`; };
+        let finished = false;
+        const finish = right => {
+          if (finished) return;
+          finished = true; record(right); mic.disabled = true; skip.hidden = true; nextBtn.hidden = false; nextBtn.focus();
+          if (!right) out.textContent += ` It is "${w.pt}".`;
+        };
         const mic = micBtn(w.pt, out, ok => {
           if (ok === null) return finish(false);
           if (ok) return finish(true);
-          if (++tries >= 3) { mic.disabled = true; finish(false); }
+          if (++tries >= 3) finish(false);
         });
-        show(head, h('div', { class: 'card' }, h('p', { class: 'muted' }, 'Say it in Portuguese'), h('div', { class: 'mid' }, w.en), h('div', { class: 'row' }, mic), out), nextBtn);
+        const skip = skipBtn(() => finish(false));
+        show(head, h('div', { class: 'card' }, h('p', { class: 'muted' }, 'Say it in Portuguese'), h('div', { class: 'mid' }, w.en), h('div', { class: 'row' }, mic, skip), out), nextBtn);
         return;
       }
       const prompt = kind === 'listen'
         ? h('div', {}, h('p', { class: 'muted' }, 'Listen and type what you hear'), h('div', { class: 'row' }, playBtn(w.pt)))
         : h('div', {}, h('p', { class: 'muted' }, 'Type it in Portuguese'), h('div', { class: 'mid' }, w.en));
-      const c = typedCard(prompt, w.pt, { result: right => { record(right); if (kind === 'listen') speak(w.pt).catch(() => {}); }, next });
+      const c = typedCard(prompt, kind === 'listen' ? w.pt : targets(w), { result: right => { record(right); if (kind === 'listen') speak(w.pt).catch(() => {}); }, next });
       show(head, h('div', { class: 'card' }, c.el));
       if (kind === 'listen') speak(w.pt).catch(() => {});
       c.focus();
@@ -150,9 +163,8 @@ async function reviews(list) {
   }
 }
 
-// Type each word 10 times, then say it. Returns the set of ranks to review early.
+// Type each word 10 times, then say it.
 async function newWords(list) {
-  const flagged = new Set();
   for (let i = 0; i < list.length; i++) {
     const w = list[i];
     await step(next => {
@@ -180,14 +192,14 @@ async function newWords(list) {
         const heard = h('p', { 'aria-live': 'polite' });
         let tries = 0;
         nextBtn.hidden = true;
+        const end = () => { mic.disabled = true; skip.hidden = true; nextBtn.hidden = false; nextBtn.focus(); };
+        const giveUp = () => { end(); heard.textContent += ' Moving on, this one comes back tomorrow.'; };
         const mic = micBtn(w.pt, heard, ok => {
-          if (ok) { nextBtn.hidden = false; nextBtn.focus(); return; }
-          if (ok === null || ++tries >= 3) {
-            flagged.add(w.rank); mic.disabled = true; nextBtn.hidden = false;
-            heard.textContent += ' Moving on, this one comes back tomorrow.';
-          }
+          if (ok) return end();
+          if (ok === null || ++tries >= 3) giveUp();
         });
-        say.replaceChildren(h('div', { class: 'row' }, playBtn(w.pt), mic), heard, nextBtn);
+        const skip = skipBtn(giveUp);
+        say.replaceChildren(h('div', { class: 'row' }, playBtn(w.pt), mic, skip), heard, nextBtn);
       };
       input.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
       show(
@@ -202,19 +214,16 @@ async function newWords(list) {
       input.focus();
     });
   }
-  return flagged;
 }
 
-async function quiz(list, flagged) {
+// Every new word comes back tomorrow; the quiz is practice and feedback.
+async function quiz(list) {
   const order = [...list].sort(() => Math.random() - 0.5);
   for (let i = 0; i < order.length; i++) {
     const w = order[i];
     await step(next => {
-      const c = typedCard(h('div', {}, h('p', { class: 'muted' }, 'Type it in Portuguese'), h('div', { class: 'mid' }, w.en)), w.pt, {
-        result: right => {
-          state.cards[w.rank] = right && !flagged.has(w.rank) ? grade(undefined, true, today()) : { box: 0, due: addDays(today(), 1) };
-          persist();
-        }, next,
+      const c = typedCard(h('div', {}, h('p', { class: 'muted' }, 'Type it in Portuguese'), h('div', { class: 'mid' }, w.en)), targets(w), {
+        result: () => { state.cards[w.rank] = seedNewCard(today()); persist(); }, next,
       });
       show(h('p', { class: 'muted' }, `Quiz ${i + 1} of ${order.length}`), h('div', { class: 'card' }, c.el));
       c.focus();
@@ -235,7 +244,7 @@ async function sentencePractice(list) {
       const nextBtn = h('button', { class: 'go', onclick: next }, 'Next');
       const out = h('p', { 'aria-live': 'polite' });
       if (kind === 'gap') {
-        const shown = s.pt.replace(new RegExp(`(^|[^\\p{L}])${s.gap}(?=[^\\p{L}]|$)`, 'iu'), '$1 ____ ');
+        const shown = gapText(s.pt, s.gap);
         const c = typedCard(h('div', {}, h('p', { class: 'muted' }, 'Fill the gap'), h('div', { class: 'mid', lang: 'pt-BR' }, shown), h('div', { class: 'en' }, s.en)),
           s.gap, { result: () => speak(s.pt).catch(() => {}), next });
         show(head, h('div', { class: 'card' }, c.el, gloss));

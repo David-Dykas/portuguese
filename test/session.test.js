@@ -38,3 +38,16 @@ test('exercise kinds rotate', () => {
   const kinds = [0, 1, 2].map(i => exerciseFor({ rank: 1 }, i));
   assert.deepEqual([...kinds].sort(), ['listen', 'say', 'type']);
 });
+
+import { answersFor, seedNewCard, gapText } from '../js/session.js';
+test('same English accepts every matching word', () => {
+  const aqui = words.find(w => w.pt === 'aqui');
+  assert.deepEqual(answersFor(aqui, words).sort(), ['aqui', 'cá']);
+});
+test('a new word is first reviewed the next day', () =>
+  assert.deepEqual(seedNewCard('2026-12-16'), { box: 0, due: '2026-12-17' }));
+test('gap text keeps punctuation tight and handles accents', () => {
+  assert.equal(gapText('Qual é o seu número?', 'número'), 'Qual é o seu ____?');
+  assert.equal(gapText('Entre, por favor.', 'entre'), '____, por favor.');
+  assert.equal(gapText('Nós vamos às oito.', 'às'), 'Nós vamos ____ oito.');
+});

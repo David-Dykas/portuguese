@@ -18,3 +18,22 @@ test('spoken: wrong or empty fails', () => {
   assert.equal(checkSpoken([], 'é'), false);
 });
 test('fold strips accents and punctuation', () => assert.equal(fold('  Você,  NÃO é? '), 'voce nao e'));
+
+test('spoken: digits match number words', () => {
+  assert.equal(checkSpoken(['2'], 'dois'), true);
+  assert.equal(checkSpoken(['2'], 'duas'), true);
+  assert.equal(checkSpoken(['30 anos'], 'trinta anos'), true);
+  assert.equal(checkSpoken(['1000'], 'mil'), true);
+  assert.equal(checkSpoken(['3'], 'dois'), false);
+});
+test('spoken: Brazilian homophones match', () => {
+  assert.equal(checkSpoken(['a'], 'há'), true);
+  assert.equal(checkSpoken(['mas'], 'mais'), true);
+  assert.equal(checkSpoken(['cem'], 'sem'), true);
+  assert.equal(checkSpoken(['o'], 'há'), false);
+});
+test('typed: decomposed accents count as right', () => assert.equal(checkTyped('não', 'não'), 'right'));
+test('typed: any of several accepted answers', () => {
+  assert.equal(checkTyped('cá', ['aqui', 'cá']), 'right');
+  assert.equal(checkTyped('ca', ['aqui', 'cá']), 'accent');
+});

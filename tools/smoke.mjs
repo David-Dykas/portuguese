@@ -32,7 +32,7 @@ const js = async expr => { const r = await send('Runtime.evaluate', { expression
 await send('Runtime.enable');
 await send('Page.enable');
 await send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 1, mobile: width < 600 });
-await send('Page.addScriptToEvaluateOnNewDocument', { source: `window.SpeechRecognition = window.webkitSpeechRecognition = class { start() { setTimeout(() => { const said = window.__say ?? ''; if (!said) { this.onerror?.({ error: 'no-speech' }); this.onend?.(); return; } const alt = [{ transcript: said }]; this.onresult?.({ results: [alt] }); this.onend?.(); }, 20); } };` });
+await send('Page.addScriptToEvaluateOnNewDocument', { source: `window.SpeechRecognition = window.webkitSpeechRecognition = class { start() { setTimeout(() => { if (window.__err) { this.onerror?.({ error: window.__err }); this.onend?.(); return; } const said = window.__say ?? ''; if (!said) { this.onerror?.({ error: 'no-speech' }); this.onend?.(); return; } const alt = [{ transcript: said }]; this.onresult?.({ results: [alt] }); this.onend?.(); }, 20); } };` });
 await send('Page.navigate', { url: 'http://localhost:8765/' });
 await sleep(4000);
 const text = () => js(`(document.getElementById("app")?.innerText) ?? ("NOAPP " + location.href + " " + document.body?.innerText?.slice(0,200))`);
@@ -49,7 +49,8 @@ for (let i = 0; i < 10; i++) {
   for (let k = 0; k < 10; k++) await typeEnter(words[i]);
   const filled = await js('document.querySelectorAll(".dots i.f").length');
   if (filled !== 10) throw new Error(`word ${i} filled ${filled}`);
-  if (i === 1) { for (let t = 0; t < 3; t++) { await js(`window.__say='banana'`); await click('Say'); await sleep(80); } log.push('MIC MISS: ' + (await js('document.body.innerText.match(/Moving on.*/)?.[0]'))); }
+  if (i === 2) { await js(`window.__err='audio-capture'`); await click('Say'); await sleep(80); await js(`window.__err=null`); log.push('NO MIC: ' + (await js('document.body.innerText.match(/Moving on.*/)?.[0]'))); }
+  else if (i === 1) { for (let t = 0; t < 3; t++) { await js(`window.__say='banana'`); await click('Say'); await sleep(80); } log.push('MIC MISS: ' + (await js('document.body.innerText.match(/Moving on.*/)?.[0]'))); }
   else { await js(`window.__say=${JSON.stringify(words[i].toUpperCase()+'!')}`); await click('Say'); await sleep(80); }
   if (i === 0) { const r = await send('Page.captureScreenshot'); (await import('node:fs')).writeFileSync('word' + width + '.png', Buffer.from(r.result.data, 'base64')); }
   await click(i < 9 ? 'Next word' : 'On to the quiz'); await sleep(50);
@@ -83,7 +84,7 @@ await click('Do 10 more reviews'); await sleep(100);
 const seen = [];
 for (let i = 0; i < 10; i++) {
   const t = await text(); seen.push(t.match(/Say it|Listen and type|Type it/)?.[0]);
-  if (t.includes('Say it in Portuguese')) { await js(`window.__say='zzz'`); for (let k = 0; k < 3; k++) { await click('Say'); await sleep(80); } await click('Next'); }
+  if (t.includes('Say it in Portuguese')) { await js(`window.__say='zzz'`); await js(`window.__say='zzz'`); await click('Say'); await sleep(80); const tid = Object.keys(await js('JSON.parse(localStorage.getItem("pt-trainer-v1")).cards')).length; await click("Can't speak now"); await sleep(30); seen.push('micDisabledAfter=' + (await js('[...document.querySelectorAll("button")].find(b=>b.textContent==="Say").disabled'))); await click('Next'); }
   else { await typeEnter('zzz'); await sleep(30); await typeEnter(''); }
   await sleep(60);
 }

@@ -533,11 +533,13 @@
    "extra": {}
   },
   {
-   "pt": "Alguém está lá?",
-   "en": "Is someone there?",
+   "pt": "Tem alguém aí?",
+   "en": "Is anyone there?",
    "kind": "gap",
    "gap": "alguém",
-   "extra": {}
+   "extra": {
+    "aí": "there (near you)"
+   }
   },
   {
    "pt": "Antes tarde do que nunca.",
@@ -1060,11 +1062,13 @@
    }
   },
   {
-   "pt": "Não é tão mal assim.",
+   "pt": "Não é tão ruim assim.",
    "en": "It's not that bad.",
    "kind": "meaning",
    "gap": null,
-   "extra": {}
+   "extra": {
+    "ruim": "bad"
+   }
   }
  ]
 }

@@ -20,7 +20,7 @@ const G = {
   liga: 'call (me liga = call me)', valeu: 'thanks (slang)', fiz: 'I did', bonito: 'beautiful, nice', vê: 'sees ("a gente se vê" = see you)',
   sete: 'seven', chover: 'to rain', horas: 'hours; o\'clock', vem: 'comes', gosto: 'I like', dessa: 'of this (de + essa)',
   comer: 'to eat', carro: 'car', chegar: 'to arrive', brasileiros: 'Brazilians', fica: 'is (located)', ajuda: 'help',
-  estou: 'I am (state, place)', fui: 'I went; I was', meia: 'half ("e meia" = half past)', hotel: 'hotel', atrasados: 'late (plural)', banheiro: 'bathroom', muitas: 'many (fem.)', jogo: 'game, match',
+  estou: 'I am (state, place)', fui: 'I went; I was', meia: 'half ("e meia" = half past)', ruim: 'bad', aí: 'there (near you)', hotel: 'hotel', atrasados: 'late (plural)', banheiro: 'bathroom', muitas: 'many (fem.)', jogo: 'game, match',
 };
 
 const S = {
@@ -82,7 +82,7 @@ const S = {
        ['meaning', 'Outro café, por favor.', 'Another coffee, please.']],
   15: [['repeat', 'Acho que sim.', 'I think so.'],
        ['say', 'Qual é o seu nome?', 'What is your name?'],
-       ['gap', 'Alguém está lá?', 'Is someone there?', 'alguém'],
+       ['gap', 'Tem alguém aí?', 'Is anyone there?', 'alguém'],
        ['meaning', 'Antes tarde do que nunca.', 'Better late than never.']],
   16: [['repeat', 'Boa noite!', 'Good night!'],
        ['say', 'Você sabe falar português?', 'Can you speak Portuguese?'],
@@ -143,7 +143,7 @@ const S = {
   30: [['repeat', 'Até logo!', 'See you soon!'],
        ['say', 'Estamos atrasados.', "We're late."],
        ['gap', 'Onde fica o banheiro?', 'Where is the bathroom?', 'fica'],
-       ['meaning', 'Não é tão mal assim.', "It's not that bad."]],
+       ['meaning', 'Não é tão ruim assim.', "It's not that bad."]],
 };
 
 const out = {}, missing = new Set();

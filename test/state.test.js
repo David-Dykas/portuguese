@@ -31,3 +31,8 @@ test('save then load', () => {
   assert.ok(m.has('pt-trainer-v1'));
   assert.deepEqual(load(st), s);
 });
+
+test('codes with broken cards are refused', () => {
+  assert.throws(() => importCode(btoa(JSON.stringify({ v: 1, day: 1, done: [], cards: { 1: null } }))), /bad code/);
+  assert.throws(() => importCode(btoa(JSON.stringify({ v: 1, day: 1, done: [], cards: { 1: { box: '1', due: 5 } } }))), /bad code/);
+});

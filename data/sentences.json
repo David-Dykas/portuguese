@@ -1,0 +1,1070 @@
+{
+ "1": [
+  {
+   "pt": "O café é para a Ana.",
+   "en": "The coffee is for Ana.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "café": "coffee",
+    "ana": "Ana (name)"
+   }
+  },
+  {
+   "pt": "O livro é da Maria e o café é do João.",
+   "en": "The book is Maria's and the coffee is João's.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "livro": "book",
+    "maria": "Maria (name)",
+    "café": "coffee",
+    "joão": "João (name)"
+   }
+  },
+  {
+   "pt": "A Ana é do Rio.",
+   "en": "Ana is from Rio.",
+   "kind": "gap",
+   "gap": "do",
+   "extra": {
+    "ana": "Ana (name)",
+    "rio": "Rio (de Janeiro)"
+   }
+  },
+  {
+   "pt": "O que é isso?",
+   "en": "What is that?",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "isso": "that (thing)"
+   }
+  }
+ ],
+ "2": [
+  {
+   "pt": "Eu não sei.",
+   "en": "I don't know.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "sei": "I know"
+   }
+  },
+  {
+   "pt": "Um café com leite, por favor.",
+   "en": "A coffee with milk, please.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "café": "coffee",
+    "leite": "milk",
+    "favor": "\"por favor\" = please"
+   }
+  },
+  {
+   "pt": "O livro está na mesa.",
+   "en": "The book is on the table.",
+   "kind": "gap",
+   "gap": "na",
+   "extra": {
+    "livro": "book",
+    "está": "is (location, state)",
+    "mesa": "table"
+   }
+  },
+  {
+   "pt": "Eu moro no Brasil.",
+   "en": "I live in Brazil.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "moro": "I live",
+    "brasil": "Brazil"
+   }
+  }
+ ],
+ "3": [
+  {
+   "pt": "Como você se chama?",
+   "en": "What's your name?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "chama": "is called (\"se chama\")"
+   }
+  },
+  {
+   "pt": "Eu me chamo Ana.",
+   "en": "My name is Ana.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "chamo": "I am called (\"me chamo\")",
+    "ana": "Ana (name)"
+   }
+  },
+  {
+   "pt": "Você foi ao mercado?",
+   "en": "Did you go to the market?",
+   "kind": "gap",
+   "gap": "ao",
+   "extra": {
+    "mercado": "market, supermarket"
+   }
+  },
+  {
+   "pt": "Mais um café, mas sem açúcar.",
+   "en": "One more coffee, but without sugar.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "café": "coffee",
+    "sem": "without",
+    "açúcar": "sugar"
+   }
+  }
+ ],
+ "4": [
+  {
+   "pt": "Isso é muito bom.",
+   "en": "That is very good.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "bom": "good"
+   }
+  },
+  {
+   "pt": "Ele tem uma casa muito grande.",
+   "en": "He has a very big house.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "casa": "house, home",
+    "grande": "big"
+   }
+  },
+  {
+   "pt": "Café ou chá?",
+   "en": "Coffee or tea?",
+   "kind": "gap",
+   "gap": "ou",
+   "extra": {
+    "café": "coffee",
+    "chá": "tea"
+   }
+  },
+  {
+   "pt": "Qual é o seu nome?",
+   "en": "What is your name?",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "qual": "which, what",
+    "nome": "name"
+   }
+  }
+ ],
+ "5": [
+  {
+   "pt": "Ela já está em casa.",
+   "en": "She is already at home.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "casa": "house, home"
+   }
+  },
+  {
+   "pt": "Eu também vou.",
+   "en": "I'm going too.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "vou": "I go; I will"
+   }
+  },
+  {
+   "pt": "Quando você vai?",
+   "en": "When are you going?",
+   "kind": "gap",
+   "gap": "quando",
+   "extra": {}
+  },
+  {
+   "pt": "Meu pai só trabalha de manhã.",
+   "en": "My dad only works in the morning.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "pai": "father",
+    "trabalha": "works",
+    "manhã": "morning (\"de manhã\" = in the morning)"
+   }
+  }
+ ],
+ "6": [
+  {
+   "pt": "Bom dia! Tudo bem?",
+   "en": "Good morning! All good?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "bom": "good",
+    "tudo": "everything, all"
+   }
+  },
+  {
+   "pt": "Até amanhã.",
+   "en": "See you tomorrow.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "amanhã": "tomorrow"
+   }
+  },
+  {
+   "pt": "Você pode me ajudar?",
+   "en": "Can you help me?",
+   "kind": "gap",
+   "gap": "pode",
+   "extra": {
+    "ajudar": "to help"
+   }
+  },
+  {
+   "pt": "Eu te amo.",
+   "en": "I love you.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "amo": "I love"
+   }
+  }
+ ],
+ "7": [
+  {
+   "pt": "Tudo bem, e você?",
+   "en": "All good, and you?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Quem está aqui agora?",
+   "en": "Who is here now?",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Eu tenho trinta anos.",
+   "en": "I am thirty years old.",
+   "kind": "gap",
+   "gap": "anos",
+   "extra": {
+    "tenho": "I have",
+    "trinta": "thirty"
+   }
+  },
+  {
+   "pt": "Minha mãe ainda não chegou.",
+   "en": "My mum hasn't arrived yet.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "mãe": "mother",
+    "chegou": "arrived"
+   }
+  }
+ ],
+ "8": [
+  {
+   "pt": "Onde você mora?",
+   "en": "Where do you live?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "mora": "you live, lives"
+   }
+  },
+  {
+   "pt": "Eu vou ao Brasil depois.",
+   "en": "I'm going to Brazil later.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Entre, por favor.",
+   "en": "Come in, please.",
+   "kind": "gap",
+   "gap": "entre",
+   "extra": {
+    "favor": "\"por favor\" = please"
+   }
+  },
+  {
+   "pt": "Este é o meu amigo.",
+   "en": "This is my friend.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "amigo": "friend"
+   }
+  }
+ ],
+ "9": [
+  {
+   "pt": "Eu não tenho tempo.",
+   "en": "I don't have time.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Eles estão no Brasil há um ano.",
+   "en": "They have been in Brazil for a year.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "ano": "year"
+   }
+  },
+  {
+   "pt": "Eu estou aqui porque moro aqui.",
+   "en": "I'm here because I live here.",
+   "kind": "gap",
+   "gap": "porque",
+   "extra": {
+    "estou": "I am (state, place)",
+    "moro": "I live"
+   }
+  },
+  {
+   "pt": "Essa é a vida.",
+   "en": "That's life.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "10": [
+  {
+   "pt": "Não é nada.",
+   "en": "It's nothing.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Vou para casa.",
+   "en": "I'm going home.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Ele sempre está em casa.",
+   "en": "He is always at home.",
+   "kind": "gap",
+   "gap": "sempre",
+   "extra": {}
+  },
+  {
+   "pt": "Esta casa é melhor.",
+   "en": "This house is better.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "11": [
+  {
+   "pt": "Eu quero um café.",
+   "en": "I want a coffee.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "café": "coffee"
+   }
+  },
+  {
+   "pt": "Eu nunca fui ao Brasil.",
+   "en": "I've never been to Brazil.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "fui": "I went; I was"
+   }
+  },
+  {
+   "pt": "Eu sou do Brasil.",
+   "en": "I'm from Brazil.",
+   "kind": "gap",
+   "gap": "sou",
+   "extra": {}
+  },
+  {
+   "pt": "Mais uma vez, por favor.",
+   "en": "One more time, please.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "favor": "\"por favor\" = please"
+   }
+  }
+ ],
+ "12": [
+  {
+   "pt": "Nossa! Que bom!",
+   "en": "Wow! How nice!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Eu não sei.",
+   "en": "I don't know.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Hoje faz muito calor.",
+   "en": "It's very hot today.",
+   "kind": "gap",
+   "gap": "faz",
+   "extra": {
+    "calor": "heat (\"faz calor\" = it is hot)"
+   }
+  },
+  {
+   "pt": "É para mim?",
+   "en": "Is it for me?",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "13": [
+  {
+   "pt": "Estou bem, e você?",
+   "en": "I'm fine, and you?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Qual é a sua cidade?",
+   "en": "Which is your city?",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Nós vamos às oito.",
+   "en": "We're going at eight.",
+   "kind": "gap",
+   "gap": "às",
+   "extra": {
+    "vamos": "we go; let's",
+    "oito": "eight"
+   }
+  },
+  {
+   "pt": "Ele quer um trabalho novo.",
+   "en": "He wants a new job.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "novo": "new"
+   }
+  }
+ ],
+ "14": [
+  {
+   "pt": "Vou pra casa.",
+   "en": "I'm going home.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "É o meu primeiro dia.",
+   "en": "It's my first day.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Cada dia é um novo dia.",
+   "en": "Every day is a new day.",
+   "kind": "gap",
+   "gap": "cada",
+   "extra": {}
+  },
+  {
+   "pt": "Outro café, por favor.",
+   "en": "Another coffee, please.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "café": "coffee",
+    "favor": "\"por favor\" = please"
+   }
+  }
+ ],
+ "15": [
+  {
+   "pt": "Acho que sim.",
+   "en": "I think so.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Qual é o seu nome?",
+   "en": "What is your name?",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Alguém está lá?",
+   "en": "Is someone there?",
+   "kind": "gap",
+   "gap": "alguém",
+   "extra": {}
+  },
+  {
+   "pt": "Antes tarde do que nunca.",
+   "en": "Better late than never.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "tarde": "late; afternoon"
+   }
+  }
+ ],
+ "16": [
+  {
+   "pt": "Boa noite!",
+   "en": "Good night!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "noite": "night"
+   }
+  },
+  {
+   "pt": "Você sabe falar português?",
+   "en": "Can you speak Portuguese?",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "português": "Portuguese"
+   }
+  },
+  {
+   "pt": "Eu moro aqui desde o ano passado.",
+   "en": "I've lived here since last year.",
+   "kind": "gap",
+   "gap": "desde",
+   "extra": {
+    "moro": "I live",
+    "passado": "last, past"
+   }
+  },
+  {
+   "pt": "Ela diz que estava em casa.",
+   "en": "She says she was at home.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "17": [
+  {
+   "pt": "Boa noite, mãe.",
+   "en": "Good night, mum.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Eu falo um pouco de português.",
+   "en": "I speak a little Portuguese.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "falo": "I speak",
+    "português": "Portuguese"
+   }
+  },
+  {
+   "pt": "Eu vou ficar aqui três dias.",
+   "en": "I'm going to stay here three days.",
+   "kind": "gap",
+   "gap": "ficar",
+   "extra": {}
+  },
+  {
+   "pt": "Ele disse que vai ao Rio.",
+   "en": "He said he's going to Rio.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "18": [
+  {
+   "pt": "Essa é a nossa casa nova.",
+   "en": "This is our new house.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Você deve estar cansado.",
+   "en": "You must be tired.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "cansado": "tired"
+   }
+  },
+  {
+   "pt": "Eu fui lá três vezes.",
+   "en": "I went there three times.",
+   "kind": "gap",
+   "gap": "vezes",
+   "extra": {
+    "fui": "I went; I was"
+   }
+  },
+  {
+   "pt": "Em caso de problema, me liga.",
+   "en": "If there is a problem, call me.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "problema": "problem",
+    "liga": "call (me liga = call me)"
+   }
+  }
+ ],
+ "19": [
+  {
+   "pt": "Valeu, cara!",
+   "en": "Thanks, mate!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "valeu": "thanks (slang)"
+   }
+  },
+  {
+   "pt": "São duas e meia.",
+   "en": "It's half past two.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "meia": "half (\"e meia\" = half past)"
+   }
+  },
+  {
+   "pt": "O que você quer dizer?",
+   "en": "What do you mean?",
+   "kind": "gap",
+   "gap": "dizer",
+   "extra": {}
+  },
+  {
+   "pt": "A mulher do meu lado é minha mãe.",
+   "en": "The woman next to me is my mum.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "20": [
+  {
+   "pt": "Vamos lá!",
+   "en": "Let's go!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Um momento, por favor.",
+   "en": "One moment, please.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "favor": "\"por favor\" = please"
+   }
+  },
+  {
+   "pt": "Não tem ninguém aqui.",
+   "en": "There's nobody here.",
+   "kind": "gap",
+   "gap": "ninguém",
+   "extra": {}
+  },
+  {
+   "pt": "É verdade, eu fiz isso.",
+   "en": "It's true, I did that.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "fiz": "I did"
+   }
+  }
+ ],
+ "21": [
+  {
+   "pt": "Quanto é?",
+   "en": "How much is it?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Que lugar bonito!",
+   "en": "What a beautiful place!",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "bonito": "beautiful, nice"
+   }
+  },
+  {
+   "pt": "Qual é o seu país?",
+   "en": "Which is your country?",
+   "kind": "gap",
+   "gap": "país",
+   "extra": {}
+  },
+  {
+   "pt": "Eu quero saber onde ele está.",
+   "en": "I want to know where he is.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "22": [
+  {
+   "pt": "A gente se vê.",
+   "en": "See you around.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "vê": "sees (\"a gente se vê\" = see you)"
+   }
+  },
+  {
+   "pt": "A conta, por favor.",
+   "en": "The bill, please.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "favor": "\"por favor\" = please"
+   }
+  },
+  {
+   "pt": "Eu acordo às sete.",
+   "en": "I wake up at seven.",
+   "kind": "gap",
+   "gap": "acordo",
+   "extra": {
+    "sete": "seven"
+   }
+  },
+  {
+   "pt": "Parece que vai chover.",
+   "en": "It looks like it's going to rain.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "chover": "to rain"
+   }
+  }
+ ],
+ "23": [
+  {
+   "pt": "Que horas são?",
+   "en": "What time is it?",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "horas": "hours; o'clock"
+   }
+  },
+  {
+   "pt": "Meu pai é uma boa pessoa.",
+   "en": "My dad is a good person.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Já está quase na hora.",
+   "en": "It's almost time.",
+   "kind": "gap",
+   "gap": "quase",
+   "extra": {}
+  },
+  {
+   "pt": "Vamos ver o jogo hoje?",
+   "en": "Shall we watch the game today?",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "24": [
+  {
+   "pt": "Ele vem amanhã.",
+   "en": "He's coming tomorrow.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "amanhã": "tomorrow"
+   }
+  },
+  {
+   "pt": "Eu gosto muito dessa música.",
+   "en": "I really like this song.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "gosto": "I like",
+    "dessa": "of this (de + essa)"
+   }
+  },
+  {
+   "pt": "Vamos comer lá fora.",
+   "en": "Let's eat outside.",
+   "kind": "gap",
+   "gap": "fora",
+   "extra": {
+    "comer": "to eat"
+   }
+  },
+  {
+   "pt": "O meu filho está dentro de casa.",
+   "en": "My son is inside the house.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "25": [
+  {
+   "pt": "Eu preciso de água.",
+   "en": "I need water.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "O que você está fazendo?",
+   "en": "What are you doing?",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "É o carro dele.",
+   "en": "It's his car.",
+   "kind": "gap",
+   "gap": "dele",
+   "extra": {
+    "carro": "car"
+   }
+  },
+  {
+   "pt": "Eles vão chegar às duas horas.",
+   "en": "They'll arrive at two o'clock.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "chegar": "to arrive"
+   }
+  }
+ ],
+ "26": [
+  {
+   "pt": "Eu queria um café, por favor.",
+   "en": "I'd like a coffee, please.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {
+    "café": "coffee",
+    "favor": "\"por favor\" = please"
+   }
+  },
+  {
+   "pt": "Não tenho dinheiro.",
+   "en": "I don't have money.",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Qual é o seu número?",
+   "en": "What's your number?",
+   "kind": "gap",
+   "gap": "número",
+   "extra": {}
+  },
+  {
+   "pt": "Isso seria muito bom.",
+   "en": "That would be really good.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "27": [
+  {
+   "pt": "Boa tarde!",
+   "en": "Good afternoon!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Meus amigos são brasileiros.",
+   "en": "My friends are Brazilian.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "brasileiros": "Brazilians"
+   }
+  },
+  {
+   "pt": "A escola fica na frente da casa.",
+   "en": "The school is in front of the house.",
+   "kind": "gap",
+   "gap": "frente",
+   "extra": {
+    "fica": "is (located)"
+   }
+  },
+  {
+   "pt": "A gente se vê na segunda.",
+   "en": "See you on Monday.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "vê": "sees (\"a gente se vê\" = see you)"
+   }
+  }
+ ],
+ "28": [
+  {
+   "pt": "Temos que sair agora.",
+   "en": "We have to leave now.",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Ela precisa de ajuda.",
+   "en": "She needs help.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "ajuda": "help"
+   }
+  },
+  {
+   "pt": "Ele é do sul do Brasil.",
+   "en": "He's from the south of Brazil.",
+   "kind": "gap",
+   "gap": "sul",
+   "extra": {}
+  },
+  {
+   "pt": "Esses são os amigos dela.",
+   "en": "Those are her friends.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ],
+ "29": [
+  {
+   "pt": "Sem problema!",
+   "en": "No problem!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Você quer ir comigo?",
+   "en": "Do you want to go with me?",
+   "kind": "say",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Eu vou embora amanhã.",
+   "en": "I'm leaving tomorrow.",
+   "kind": "gap",
+   "gap": "embora",
+   "extra": {
+    "amanhã": "tomorrow"
+   }
+  },
+  {
+   "pt": "O hotel fica no centro.",
+   "en": "The hotel is in the centre.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {
+    "hotel": "hotel",
+    "fica": "is (located)"
+   }
+  }
+ ],
+ "30": [
+  {
+   "pt": "Até logo!",
+   "en": "See you soon!",
+   "kind": "repeat",
+   "gap": null,
+   "extra": {}
+  },
+  {
+   "pt": "Estamos atrasados.",
+   "en": "We're late.",
+   "kind": "say",
+   "gap": null,
+   "extra": {
+    "atrasados": "late (plural)"
+   }
+  },
+  {
+   "pt": "Onde fica o banheiro?",
+   "en": "Where is the bathroom?",
+   "kind": "gap",
+   "gap": "fica",
+   "extra": {
+    "banheiro": "bathroom"
+   }
+  },
+  {
+   "pt": "Não é tão mal assim.",
+   "en": "It's not that bad.",
+   "kind": "meaning",
+   "gap": null,
+   "extra": {}
+  }
+ ]
+}

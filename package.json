@@ -1,0 +1,6 @@
+{
+  "name": "portuguese-trainer",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

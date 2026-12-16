@@ -65,6 +65,12 @@ for (let i = 0; i < 10; i++) {
   await typeEnter('');
   await sleep(30);
 }
+// The missed one comes back at the end, labelled; answer it right.
+const againQuiz = await text();
+log.push('QUIZ REPEAT: ' + (againQuiz.match(/Again: quiz you missed/)?.[0] ?? 'MISSING'));
+{ const en = await js('document.querySelector(".card .mid").innerText');
+  const pt = csvMap.split('\n').slice(1, 11).find(l => l.includes(en.split(';')[0].split(',')[0])).split(',')[1];
+  await typeEnter(pt); await sleep(30); await typeEnter(''); await sleep(30); }
 log.push('AFTER QUIZ: ' + (await text()).slice(0, 120).replace(/\n+/g, ' | '));
 // Sentences: 4 for Day 1, headless has no mic or voice so kinds fall back.
 for (let i = 0; i < 4; i++) {
@@ -81,13 +87,17 @@ log.push('HOME2: ' + (await text()).replace(/\n+/g, ' | '));
 await js(`(()=>{const s=JSON.parse(localStorage.getItem("pt-trainer-v1"));for(const r of Object.keys(s.cards))s.cards[r].due="2026-01-01";localStorage.setItem("pt-trainer-v1",JSON.stringify(s));return true})()`);
 await send('Page.reload'); await sleep(3000);
 await click('Do 10 more reviews'); await sleep(100);
-const seen = [];
+const seen = [], missed = [];
 for (let i = 0; i < 10; i++) {
   const t = await text(); seen.push(t.match(/Say it|Listen and type|Type it/)?.[0]);
   if (t.includes('Say it in Portuguese')) { await js(`window.__say='zzz'`); await js(`window.__say='zzz'`); await click('Say'); await sleep(80); const tid = Object.keys(await js('JSON.parse(localStorage.getItem("pt-trainer-v1")).cards')).length; await click("Can't speak now"); await sleep(30); seen.push('micDisabledAfter=' + (await js('[...document.querySelectorAll("button")].find(b=>b.textContent==="Say").disabled'))); await click('Next'); }
-  else { await typeEnter('zzz'); await sleep(30); await typeEnter(''); }
+  else { await typeEnter('zzz'); await sleep(30); missed.push(await js('document.querySelector("p.no").innerText.match(/"(.+?)"/)[1]')); await typeEnter(''); }
   await sleep(60);
 }
+// Typed misses come back in order; answer them right this time. Skipped speaking does not come back.
+let repeats = 0;
+while ((await text()).includes('Again: review')) { await typeEnter(missed[repeats++]); await sleep(30); await typeEnter(''); await sleep(60); }
+log.push('REVIEW REPEATS ' + repeats + ' of ' + missed.length + ' typed misses');
 const after = await js('JSON.parse(localStorage.getItem("pt-trainer-v1")).cards');
 log.push('REVIEWS kinds=' + JSON.stringify(seen) + ' all box0 due tomorrow: ' + Object.values(after).every(c => c.box === 0 && c.due > "2026-12-16"));
 log.push('AFTER REVIEWS: ' + (await text()).slice(0, 80).replace(/\n+/g, ' | '));

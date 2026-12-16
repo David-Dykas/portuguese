@@ -51,3 +51,16 @@ test('gap text keeps punctuation tight and handles accents', () => {
   assert.equal(gapText('Entre, por favor.', 'entre'), '____, por favor.');
   assert.equal(gapText('Nós vamos às oito.', 'às'), 'Nós vamos ____ oito.');
 });
+
+import { runQueue } from '../js/session.js';
+test('wrong answers come back at the end until right; skips do not', async () => {
+  const answers = { a: [false, false, true], b: [true], c: [null] };
+  const seen = [];
+  await runQueue(['a', 'b', 'c'], async (item, repeat) => { seen.push(`${item}${repeat ? '*' : ''}`); return answers[item].shift(); });
+  assert.deepEqual(seen, ['a', 'b', 'c', 'a*', 'a*']);
+});
+test('position counts the first pass only', async () => {
+  const pos = [];
+  await runQueue(['a', 'b'], async (item, repeat, i, n) => { pos.push(`${i}/${n}`); return item === 'b' || repeat; });
+  assert.deepEqual(pos, ['1/2', '2/2', '1/2']);
+});

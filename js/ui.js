@@ -3,7 +3,7 @@ import { parseWords } from './words.js';
 import { checkTyped, checkSpoken } from './check.js';
 import { grade, today } from './srs.js';
 import { load, save, finishSession, daysDone, exportCode, importCode } from './state.js';
-import { buildSession, completeNewDay, exerciseFor, answersFor, seedNewCard, gapText } from './session.js';
+import { buildSession, completeNewDay, exerciseFor, answersFor, seedNewCard, gapText, runQueue } from './session.js';
 import { canListen, hasPtVoice, speak, listen } from './speech.js';
 
 const app = document.getElementById('app');
@@ -100,18 +100,18 @@ async function run(s) {
   done();
 }
 
-// A step resolves when the user presses Next.
+// A step resolves with the answer (true right, false wrong, null neither) when the user presses Next.
 const step = build => new Promise(resolve => build(resolve));
 
 function typedCard(prompt, target, onAnswer, { reviewRules = true } = {}) {
   const input = h('input', { autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false', lang: 'pt-BR', 'aria-label': 'Your answer' });
   const out = h('p', { 'aria-live': 'polite' });
   const btn = h('button', { class: 'go' }, 'Check');
-  let answered = false;
+  let answered = false, right = null;
   const submit = () => {
-    if (answered) return onAnswer.next();
+    if (answered) return onAnswer.next(right);
     const r = checkTyped(input.value, target);
-    const right = r === 'right' || (reviewRules && r === 'accent');
+    right = r === 'right' || (reviewRules && r === 'accent');
     const main = [].concat(target)[0];
     out.textContent = r === 'right' ? 'Correct.' : r === 'accent' ? `Nearly: watch the accent, it is "${main}".` : `It is "${main}".`;
     out.className = right ? 'ok' : 'no';
@@ -123,32 +123,34 @@ function typedCard(prompt, target, onAnswer, { reviewRules = true } = {}) {
   return { el: [prompt, input, out, btn], focus: () => input.focus() };
 }
 
+const label = (what, repeat, i, n) => h('p', { class: 'muted' }, repeat ? `Again: ${what.toLowerCase()} you missed` : `${what} ${i} of ${n}`);
+
+// Only the first answer counts for the spacing; a miss comes back at the end of the round.
 async function reviews(list) {
-  for (let i = 0; i < list.length; i++) {
-    const w = list[i];
-    let kind = exerciseFor(w, i);
+  await runQueue(list, (w, repeat, i, n) => {
+    let kind = exerciseFor(w, i - 1);
     if (kind === 'say' && !canListen()) kind = 'type';
     if (kind === 'listen' && !voiceOk) kind = 'type';
-    await step(next => {
-      const head = h('p', { class: 'muted' }, `Review ${i + 1} of ${list.length}`);
-      const record = right => { state.cards[w.rank] = grade(state.cards[w.rank], right, today()); persist(); };
+    return step(next => {
+      const head = label('Review', repeat, i, n);
+      const record = right => { if (!repeat) { state.cards[w.rank] = grade(state.cards[w.rank], right, today()); persist(); } };
       if (kind === 'say') {
         const out = h('p', { 'aria-live': 'polite' });
         let tries = 0;
-        const nextBtn = h('button', { class: 'go', onclick: next }, 'Next');
+        let finished = false, answer = null;
+        const nextBtn = h('button', { class: 'go', onclick: () => next(answer) }, 'Next');
         nextBtn.hidden = true;
-        let finished = false;
-        const finish = right => {
+        const finish = (right, skipped = false) => {
           if (finished) return;
-          finished = true; record(right); mic.disabled = true; skip.hidden = true; nextBtn.hidden = false; nextBtn.focus();
+          finished = true; record(right); answer = skipped ? null : right; mic.disabled = true; skip.hidden = true; nextBtn.hidden = false; nextBtn.focus();
           if (!right) out.textContent += ` It is "${w.pt}".`;
         };
         const mic = micBtn(w.pt, out, ok => {
-          if (ok === null) return finish(false);
+          if (ok === null) return finish(false, true);
           if (ok) return finish(true);
           if (++tries >= 3) finish(false);
         });
-        const skip = skipBtn(() => finish(false));
+        const skip = skipBtn(() => finish(false, true));
         show(head, h('div', { class: 'card' }, h('p', { class: 'muted' }, 'Say it in Portuguese'), h('div', { class: 'mid' }, w.en), h('div', { class: 'row' }, mic, skip), out), nextBtn);
         return;
       }
@@ -160,7 +162,7 @@ async function reviews(list) {
       if (kind === 'listen') speak(w.pt).catch(() => {});
       c.focus();
     });
-  }
+  });
 }
 
 // Type each word 10 times, then say it.
@@ -219,29 +221,26 @@ async function newWords(list) {
 // Every new word comes back tomorrow; the quiz is practice and feedback.
 async function quiz(list) {
   const order = [...list].sort(() => Math.random() - 0.5);
-  for (let i = 0; i < order.length; i++) {
-    const w = order[i];
-    await step(next => {
+  await runQueue(order, (w, repeat, i, n) =>
+    step(next => {
       const c = typedCard(h('div', {}, h('p', { class: 'muted' }, 'Type it in Portuguese'), h('div', { class: 'mid' }, w.en)), targets(w), {
-        result: () => { state.cards[w.rank] = seedNewCard(today()); persist(); }, next,
+        result: () => { if (!repeat) { state.cards[w.rank] = seedNewCard(today()); persist(); } }, next,
       });
-      show(h('p', { class: 'muted' }, `Quiz ${i + 1} of ${order.length}`), h('div', { class: 'card' }, c.el));
+      show(label('Quiz', repeat, i, n), h('div', { class: 'card' }, c.el));
       c.focus();
-    });
-  }
+    }));
 }
 
 async function sentencePractice(list) {
-  for (let i = 0; i < list.length; i++) {
-    const s = list[i];
+  await runQueue(list, (s, repeat, i, n) => {
     let kind = s.kind;
     if ((kind === 'repeat' || kind === 'say') && !canListen()) kind = 'self';
     if (kind === 'meaning' && !voiceOk) kind = 'self';
-    await step(next => {
-      const head = h('p', { class: 'muted' }, `Sentence ${i + 1} of ${list.length}`);
+    return step(next => {
+      const head = label('Sentence', repeat, i, n);
       const gloss = Object.keys(s.extra ?? {}).length
         ? h('p', { class: 'gloss' }, 'New here: ' + Object.entries(s.extra).map(([k, v]) => `${k} = ${v}`).join(', ')) : null;
-      const nextBtn = h('button', { class: 'go', onclick: next }, 'Next');
+      const nextBtn = h('button', { class: 'go', onclick: () => next(null) }, 'Next');
       const out = h('p', { 'aria-live': 'polite' });
       if (kind === 'gap') {
         const shown = gapText(s.pt, s.gap);
@@ -270,7 +269,7 @@ async function sentencePractice(list) {
       show(head, h('div', { class: 'card' }, body, h('div', { class: 'row' }, kind === 'repeat' ? playBtn(s.pt) : null, mic), out, gloss), nextBtn);
       if (kind === 'repeat') speak(s.pt).catch(() => {});
     });
-  }
+  });
 }
 
 function done() {

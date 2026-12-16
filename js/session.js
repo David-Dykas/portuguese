@@ -41,3 +41,13 @@ export function gapText(pt, gap) {
   const esc = gap.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return pt.replace(new RegExp(`(^|[^\\p{L}])${esc}(?=[^\\p{L}]|$)`, 'iu'), '$1____');
 }
+
+// Asks each item; a wrong answer (false) goes back to the end until it is right.
+// A skip (null) or a right answer (true) is done. ask(item, repeat, i, n): i is the item's place in the first pass.
+export async function runQueue(items, ask) {
+  const queue = items.map((item, i) => ({ item, i: i + 1, repeat: false }));
+  while (queue.length) {
+    const q = queue.shift();
+    if ((await ask(q.item, q.repeat, q.i, items.length)) === false) queue.push({ ...q, repeat: true });
+  }
+}

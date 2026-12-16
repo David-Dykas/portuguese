@@ -1,8 +1,9 @@
-// One-off: builds data/sentences.json for Days 1 to 30, attaching glosses for words not learned yet.
+// Builds data/sentences.json for Days 1 to 30, attaching glosses for words not learned yet.
 import { readFileSync, writeFileSync } from 'node:fs';
-const root = process.argv[2] ?? new URL('..', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1').replace(/\/$/, '');
-const { parseWords } = await import(`file:///${root}/js/words.js`);
-const { fold } = await import(`file:///${root}/js/check.js`);
+import { fileURLToPath } from "node:url";
+import { parseWords } from "../js/words.js";
+import { fold } from "../js/check.js";
+const root = fileURLToPath(new URL("..", import.meta.url));
 const words = parseWords(readFileSync(`${root}/data/top2000.csv`, 'utf8'));
 
 const G = {

@@ -1,0 +1,2001 @@
+﻿Rank,Portuguese word,English,Day
+1,de,"of, from",1
+2,a,"the (fem.); to",1
+3,o,the (masc.),1
+4,que,"that, which, what",1
+5,e,and,1
+6,do,of the (de + o),1
+7,em,"in, on, at",1
+8,da,of the (de + a),1
+9,é,is,1
+10,para,"for, to",1
+11,não,"no, not",2
+12,um,"a, an, one (masc.)",2
+13,uma,"a, an, one (fem.)",2
+14,com,with,2
+15,no,"in the, on the (em + o)",2
+16,se,"if; oneself",2
+17,na,"in the, on the (em + a)",2
+18,por,"by, for, through",2
+19,os,the (masc. plural),2
+20,eu,I,2
+21,como,"how, like, as",3
+22,as,the (fem. plural),3
+23,mais,"more, most",3
+24,dos,of the (de + os),3
+25,mas,but,3
+26,foi,"was; went",3
+27,ao,to the (a + o),3
+28,me,"me, myself",3
+29,você,you,3
+30,ser,to be (permanent),3
+31,seu,"your, his, her (masc.)",4
+32,sua,"your, his, her (fem.)",4
+33,tem,"has; there is",4
+34,são,"are; saint",4
+35,das,of the (de + as),4
+36,ou,or,4
+37,à,to the (a + a),4
+38,ele,"he, it",4
+39,muito,"very, much, a lot",4
+40,isso,that (thing),4
+41,já,"already, now",5
+42,nos,"us; in the (em + os)",5
+43,também,"also, too",5
+44,quando,when,5
+45,está,"is (temporary state, location)",5
+46,meu,my (masc.),5
+47,pelo,"by the, through the (por + o)",5
+48,ela,"she, it",5
+49,vai,"goes; will",5
+50,só,"only, just; alone",5
+51,dia,day,6
+52,pela,"by the, through the (por + a)",6
+53,sobre,"about, on, over",6
+54,bem,"well, good",6
+55,até,"until, even",6
+56,mesmo,"same; even, really",6
+57,pode,"can, may",6
+58,pessoas,people,6
+59,te,"you, yourself",6
+60,ter,to have,6
+61,tudo,"everything, all",7
+62,ainda,"still, yet",7
+63,aqui,here,7
+64,fazer,"to do, to make",7
+65,minha,my (fem.),7
+66,anos,years,7
+67,todos,"everyone, all",7
+68,quem,who,7
+69,sem,without,7
+70,agora,now,7
+71,entre,"between, among",8
+72,era,"was, used to be; era",8
+73,seus,"your, his, her (masc. plural)",8
+74,nas,"in the, on the (em + as)",8
+75,assim,"like this, so",8
+76,depois,"after, later",8
+77,este,this (masc.),8
+78,onde,where,8
+79,vou,"I go; I will",8
+80,brasil,Brazil,8
+81,mundo,world,9
+82,estão,"are (they, temporary)",9
+83,esse,that (masc.),9
+84,tempo,"time; weather",9
+85,vida,life,9
+86,essa,that (fem.),9
+87,eles,they (masc.),9
+88,há,"there is, there are; ago",9
+89,porque,because,9
+90,tenho,I have,9
+91,casa,"house, home",10
+92,nada,nothing,10
+93,ver,to see,10
+94,melhor,"better, best",10
+95,bom,good (masc.),10
+96,foram,"were; went (they)",10
+97,sempre,always,10
+98,ano,year,10
+99,grande,"big, great",10
+100,esta,this (fem.),10
+101,vez,"time, occasion",11
+102,aos,to the (a + os),11
+103,apenas,"only, just",11
+104,coisa,thing,11
+105,sou,I am (permanent),11
+106,suas,"your, his, her (fem. plural)",11
+107,dois,two (masc.),11
+108,nunca,never,11
+109,todo,"all, every, whole",11
+110,quero,I want,11
+111,mim,me (after a preposition),12
+112,parte,part,12
+113,outros,"others, other",12
+114,hoje,today,12
+115,sei,I know,12
+116,tão,"so, such",12
+117,então,"then, so",12
+118,nem,"nor, not even",12
+119,nossa,"our (fem.); wow! (Brazil)",12
+120,faz,"does, makes",12
+121,cidade,city,13
+122,qual,"which, what",13
+123,às,"to the (a + as); at (time)",13
+124,deus,god,13
+125,quer,wants,13
+126,estou,I am (temporary state),13
+127,trabalho,"work, job",13
+128,nós,"we; knots",13
+129,durante,during,13
+130,estado,"state; been",13
+131,forma,"form, shape, way",14
+132,novo,new (masc.),14
+133,pra,"for, to (spoken form of para)",14
+134,seja,"be (subjunctive); whether",14
+135,dias,days,14
+136,maior,"bigger, biggest",14
+137,outro,"other, another (masc.)",14
+138,primeiro,first (masc.),14
+139,será,will be,14
+140,cada,"each, every",14
+141,lá,"there, over there",15
+142,qualquer,"any, whichever",15
+143,sim,yes,15
+144,acho,"I think; I find",15
+145,menos,"less, minus, except",15
+146,alguém,someone,15
+147,antes,before,15
+148,coisas,things,15
+149,nome,name,15
+150,sendo,being,15
+151,desde,"since, from",16
+152,diz,says,16
+153,falar,"to speak, to talk",16
+154,sabe,knows,16
+155,tinha,had,16
+156,contra,against,16
+157,dar,to give,16
+158,ir,to go,16
+159,boa,good (fem.),16
+160,estava,was (temporary state),16
+161,três,three,17
+162,alguns,"some, a few (masc.)",17
+163,ficar,"to stay, to become",17
+164,mãe,mother,17
+165,pouco,"little, few",17
+166,rio,"river; I laugh",17
+167,segundo,"second; according to",17
+168,além,"beyond, besides",17
+169,disse,said,17
+170,noite,night,17
+171,nosso,our (masc.),18
+172,nova,new (fem.),18
+173,toda,"all, every, whole (fem.)",18
+174,caso,"case; in case",18
+175,deve,"must, should; owes",18
+176,história,"history, story",18
+177,podem,"can, may (they)",18
+178,vezes,"times, occasions",18
+179,estar,to be (temporary state),18
+180,após,after,18
+181,duas,two (fem.),19
+182,grupo,group,19
+183,meio,"half, middle; means",19
+184,primeira,first (fem.),19
+185,tipo,"type, kind; like (filler)",19
+186,todas,"all, every (fem. plural)",19
+187,cara,"face; guy (Brazil); expensive",19
+188,dizer,"to say, to tell",19
+189,lado,side,19
+190,mulher,"woman, wife",19
+191,outras,"others, other (fem.)",20
+192,enquanto,while,20
+193,fez,"did, made",20
+194,ninguém,nobody,20
+195,outra,"other, another (fem.)",20
+196,momento,moment,20
+197,vamos,"we go; let's go",20
+198,verdade,truth,20
+199,vocês,you (plural),20
+200,aí,"there (near you); then",20
+201,foto,photo,21
+202,lugar,place,21
+203,nacional,national,21
+204,país,country,21
+205,presidente,president,21
+206,quanto,how much,21
+207,saber,to know (facts),21
+208,sido,been,21
+209,volta,"return, lap; comes back",21
+210,pelos,"by the (por + os); hairs",21
+211,algo,something,22
+212,conta,"account, bill; tells",22
+213,família,family,22
+214,gente,"people; ""a gente"" = we",22
+215,algumas,"some, a few (fem.)",22
+216,fim,end,22
+217,final,"final, end",22
+218,parece,"seems, looks like",22
+219,semana,week,22
+220,acordo,"agreement; I wake up",22
+221,hora,"hour, time",23
+222,jogo,"game, match; I play",23
+223,num,"in a, on a (em + um)",23
+224,pessoa,person,23
+225,têm,have (they),23
+226,através,through,23
+227,governo,government,23
+228,meus,my (masc. plural),23
+229,pai,father,23
+230,quase,almost,23
+231,tanto,so much,24
+232,tu,you (informal),24
+233,dentro,inside,24
+234,filho,"son, child",24
+235,fora,"outside, out",24
+236,homem,man,24
+237,vem,comes,24
+238,vídeo,video,24
+239,música,"music, song",24
+240,pois,"because, since; well",24
+241,preciso,"I need; necessary; precise",25
+242,vão,"go; will (they)",25
+243,água,water,25
+244,disso,of that (de + isso),25
+245,fazendo,"doing, making",25
+246,horas,"hours; o'clock",25
+247,janeiro,January,25
+248,poder,"power; to be able to, can",25
+249,dele,"his, of him",25
+250,direito,"right; law; straight",25
+251,mil,thousand,26
+252,muitos,many (masc.),26
+253,numa,"in a, on a (em + uma)",26
+254,número,number,26
+255,dinheiro,money,26
+256,dá,gives,26
+257,queria,"wanted; would like",26
+258,seria,would be,26
+259,sistema,system,26
+260,amor,love,26
+261,escola,school,27
+262,frente,front,27
+263,mesma,same (fem.),27
+264,muitas,many (fem.),27
+265,tarde,"afternoon; late",27
+266,local,"place; local",27
+267,morte,death,27
+268,segunda,"second (fem.); Monday",27
+269,amigos,friends,27
+270,brasileiro,Brazilian (masc.),27
+271,precisa,needs,28
+272,projeto,project,28
+273,região,region,28
+274,sair,"to leave, to go out",28
+275,sul,south,28
+276,temos,we have,28
+277,teve,had,28
+278,área,area,28
+279,dela,"her, hers, of her",28
+280,esses,those (masc.),28
+281,lei,law,29
+282,partir,"to leave, to break; ""a partir de"" = from",29
+283,problema,problem,29
+284,público,"public, audience",29
+285,site,website,29
+286,alguma,"some, any (fem.)",29
+287,comigo,with me,29
+288,embora,"although; away",29
+289,guerra,war,29
+290,centro,centre,29
+291,deixar,"to leave, to let",30
+292,elas,they (fem.),30
+293,essas,those (fem.),30
+294,estamos,we are (temporary state),30
+295,fica,"stays, becomes; is located",30
+296,filme,film,30
+297,havia,"there was, there were",30
+298,importante,important,30
+299,logo,"soon, right away; therefore",30
+300,mal,"badly; evil; barely",30
+301,sob,under,31
+302,geral,general,31
+303,lhe,"to him, to her, to you",31
+304,programa,"programme, show",31
+305,social,social,31
+306,vários,"several, various (masc.)",31
+307,certo,"right, correct; certain",31
+308,equipe,team (Brazil),31
+309,feito,"done, made",31
+310,neste,in this (em + este),31
+311,segurança,"security, safety; security guard",32
+312,terra,"earth, land",32
+313,estados,states,32
+314,exemplo,example,32
+315,falta,"lack; foul; is missing",32
+316,favor,favour,32
+317,série,series,32
+318,vi,I saw,32
+319,causa,"cause; causes",32
+320,mulheres,women,32
+321,uso,"use; I use",33
+322,aquele,"that (over there, masc.)",33
+323,brasileira,Brazilian (fem.),33
+324,crianças,children,33
+325,deste,of this (de + este),33
+326,feira,"fair, market; weekday ending",33
+327,fosse,"were; went (subjunctive)",33
+328,isto,this (thing),33
+329,milhões,millions,33
+330,população,population,33
+331,posso,"I can, may I",34
+332,quatro,four,34
+333,deu,gave,34
+334,ficou,"stayed, became",34
+335,nossos,our (masc. plural),34
+336,polícia,police,34
+337,processo,"process; lawsuit",34
+338,usar,"to use, to wear",34
+339,ajuda,"help; helps",34
+340,cabeça,head,34
+341,cerca,"about, around; fence",35
+342,corpo,body,35
+343,desta,of this (de + esta),35
+344,fui,"I was; I went",35
+345,meses,months,35
+346,problemas,problems,35
+347,realmente,really,35
+348,tenha,have (subjunctive),35
+349,várias,"several, various (fem.)",35
+350,algum,"some, any (masc.)",35
+351,cinco,five,36
+352,desenvolvimento,development,36
+353,dessa,of that (de + essa),36
+354,grandes,"big, great (plural)",36
+355,início,"beginning, start",36
+356,livro,book,36
+357,medo,fear,36
+358,passar,"to pass, to spend (time); to iron",36
+359,relação,"relationship, relation",36
+360,tal,such,36
+361,ajudar,to help,37
+362,amigo,friend (masc.),37
+363,claro,"clear, light; of course",37
+364,deles,"their, theirs, of them",37
+365,existe,"exists, there is",37
+366,pelas,by the (por + as),37
+367,atenção,attention,37
+368,chegar,to arrive,37
+369,desse,of that (de + esse),37
+370,fotos,photos,37
+371,informações,information,38
+372,muita,"much, a lot (fem.)",38
+373,norte,north,38
+374,política,"politics, policy",38
+375,ponto,"point; full stop",38
+376,possível,possible,38
+377,quais,which (plural),38
+378,quiser,want (future subjunctive),38
+379,rede,"net, network; hammock",38
+380,universidade,university,38
+381,apesar,"despite, in spite",39
+382,começou,"began, started",39
+383,feliz,happy,39
+384,gosto,"I like; taste",39
+385,homens,men,39
+386,maneira,"way, manner",39
+387,nesse,in that (em + esse),39
+388,última,last (fem.),39
+389,difícil,difficult,39
+390,empresa,"company, business",39
+391,estes,these (masc.),40
+392,fala,"speaks; speech",40
+393,força,"strength, force",40
+394,internet,internet,40
+395,passado,"past; last (week, year)",40
+396,rua,street,40
+397,veja,"see! look!; see (subjunctive)",40
+398,base,"base, basis",40
+399,dados,"data; dice; given",40
+400,demais,"too much; the rest",40
+401,eram,"were, used to be (they)",41
+402,especial,special,41
+403,internacional,international,41
+404,manhã,morning,41
+405,nenhum,"none, not any (masc.)",41
+406,olha,"look!; looks",41
+407,pensar,to think,41
+408,povo,"people, nation",41
+409,diferentes,different (plural),41
+410,falando,speaking,41
+411,merda,shit (vulgar),42
+412,poderia,"could, might",42
+413,pontos,"points; stitches",42
+414,porém,however,42
+415,unidos,united,42
+416,atrás,"behind; ago",42
+417,deixa,"leaves, lets",42
+418,futebol,football,42
+419,mês,month,42
+420,pessoal,"personal; folks, staff",42
+421,próprio,"own, proper (masc.)",43
+422,saúde,"health; cheers!",43
+423,somos,we are (permanent),43
+424,entanto,"""no entanto"" = however",43
+425,maioria,majority,43
+426,mão,hand,43
+427,papel,"paper; role",43
+428,paz,peace,43
+429,real,"real; royal; Brazilian currency",43
+430,talvez,"maybe, perhaps",43
+431,último,last (masc.),44
+432,acabou,"finished, it's over; ran out",44
+433,aconteceu,happened,44
+434,chegou,arrived,44
+435,encontrar,"to find, to meet",44
+436,fazem,"do, make (they)",44
+437,federal,federal,44
+438,forte,"strong; fort",44
+439,fácil,easy,44
+440,melhores,"better, best (plural)",44
+441,minhas,my (fem. plural),45
+442,minutos,minutes,45
+443,outubro,October,45
+444,passa,"passes; raisin",45
+445,países,countries,45
+446,produção,production,45
+447,sociedade,society,45
+448,voltar,"to return, to go back",45
+449,educação,"education; good manners",45
+450,fato,"fact (Brazil); suit (Portugal)",45
+451,filhos,"children, sons",46
+452,fiz,"I did, I made",46
+453,legal,"legal; cool (Brazil)",46
+454,longo,long (masc.),46
+455,março,March,46
+456,passou,"passed, spent",46
+457,si,"oneself, himself, herself",46
+458,sinto,I feel,46
+459,uns,"some, a few (masc.)",46
+460,acesso,access,46
+461,aquela,"that (over there, fem.)",47
+462,campo,"field, countryside",47
+463,coração,heart,47
+464,cultura,culture,47
+465,estavam,"were (they, temporary)",47
+466,junho,June,47
+467,lista,list,47
+468,nenhuma,"none, not any (fem.)",47
+469,pena,"pity; penalty; feather",47
+470,portugal,Portugal,47
+471,senhor,"sir, Mr; lord",48
+472,viu,saw,48
+473,certeza,certainty,48
+474,começar,"to begin, to start",48
+475,consigo,"I manage, I can; with oneself",48
+476,espaço,space,48
+477,evento,event,48
+478,filha,daughter,48
+479,oficial,"official; officer",48
+480,ouvir,"to hear, to listen",48
+481,palavras,words,49
+482,perto,"near, close",49
+483,principal,"main, principal",49
+484,setembro,September,49
+485,vivo,"alive; I live",49
+486,vê,sees,49
+487,único,"only, unique (masc.)",49
+488,alto,"tall, high; loud",49
+489,apoio,support,49
+490,diferente,different,49
+491,entrar,"to enter, to go in",50
+492,ideia,idea,50
+493,junto,together,50
+494,levar,"to take, to carry",50
+495,maio,May,50
+496,nessa,in that (em + essa),50
+497,ontem,yesterday,50
+498,porto,"port, harbour",50
+499,própria,"own, proper (fem.)",50
+500,serviço,service,50
+501,única,"only, unique (fem.)",51
+502,agosto,August,51
+503,bastante,"quite, enough, a lot",51
+504,jovem,"young; young person",51
+505,livre,free,51
+506,língua,"language, tongue",51
+507,nesta,in this (em + esta),51
+508,olhos,eyes,51
+509,pais,parents,51
+510,período,period,51
+511,português,Portuguese (masc.),52
+512,seis,six,52
+513,situação,situation,52
+514,sério,"serious; seriously",52
+515,time,team (Brazil),52
+516,via,"way, road; via; used to see",52
+517,acha,"thinks; finds",52
+518,amanhã,tomorrow,52
+519,caminho,"path, way",52
+520,carro,car,52
+521,deveria,"should, ought to",53
+522,dezembro,December,53
+523,energia,"energy, power",53
+524,festa,party,53
+525,novas,new (fem. plural),53
+526,nível,level,53
+527,questão,"question, issue",53
+528,respeito,respect,53
+529,total,total,53
+530,vista,"view, sight",53
+531,abril,April,54
+532,acontece,happens,54
+533,devido,"due, owing",54
+534,informação,information,54
+535,inglês,"English; Englishman",54
+536,irmão,brother,54
+537,novembro,November,54
+538,objetivo,"goal, objective",54
+539,partido,"political party; broken",54
+540,plano,"plan; flat",54
+541,podemos,we can,55
+542,sociais,social (plural),55
+543,sucesso,success,55
+544,trabalhar,to work,55
+545,vale,"is worth; OK; valley",55
+546,viver,to live,55
+547,américa,America,55
+548,capital,capital,55
+549,cima,"top; ""em cima"" = on top",55
+550,justiça,justice,55
+551,linha,"line; thread",56
+552,membros,"members; limbs",56
+553,mundial,"worldwide; world (adj.)",56
+554,nossas,our (fem. plural),56
+555,presente,"present; gift",56
+556,professor,teacher (masc.),56
+557,quarto,"bedroom; fourth; quarter",56
+558,seguir,to follow,56
+559,tendo,having,56
+560,teu,"your (informal, masc.)",56
+561,ali,there (over there),57
+562,ação,"action; share (stock)",57
+563,cidades,cities,57
+564,copa,"cup (tournament); pantry",57
+565,criança,child,57
+566,estas,these (fem.),57
+567,grupos,groups,57
+568,ia,"was going, used to go",57
+569,imagem,"image, picture",57
+570,jogos,games,57
+571,julho,July,58
+572,luz,light,58
+573,militar,"military; soldier",58
+574,modo,"way, manner, mode",58
+575,movimento,movement,58
+576,novos,new (masc. plural),58
+577,ordem,order,58
+578,próximo,"next, near (masc.)",58
+579,tomar,"to take; to drink",58
+580,voz,voice,58
+581,ar,air,59
+582,construção,"construction, building",59
+583,espero,"I hope, I wait",59
+584,fevereiro,February,59
+585,futuro,future,59
+586,idade,age,59
+587,mudar,"to change, to move",59
+588,obrigado,thank you (said by a man),59
+589,vejo,I see,59
+590,visto,"seen; visa",59
+591,acredito,I believe,60
+592,baixo,"low, short; bass",60
+593,chega,"arrives; enough!",60
+594,controle,control (Brazil),60
+595,direitos,rights,60
+596,empresas,companies,60
+597,jeito,"way, manner; knack",60
+598,oi,hi (Brazil),60
+599,principais,main (plural),60
+600,principalmente,"mainly, especially",60
+601,pública,public (fem.),61
+602,resultado,result,61
+603,sala,"room, living room",61
+604,seguinte,"following, next",61
+605,tradução,translation,61
+606,valor,"value, worth",61
+607,ah,"ah, oh",61
+608,chamado,"called; call",61
+609,comprar,to buy,61
+610,conselho,"advice; council",61
+611,daqui,from here,62
+612,edição,"edition; editing",62
+613,encontro,"meeting, date; I find",62
+614,irá,"will go; will",62
+615,ler,to read,62
+616,luta,"fight, struggle",62
+617,manter,"to keep, to maintain",62
+618,mensagem,message,62
+619,novamente,again,62
+620,obrigada,thank you (said by a woman),62
+621,organização,organisation,63
+622,palavra,word,63
+623,parar,to stop,63
+624,pergunta,"question; asks",63
+625,significa,"means, signifies",63
+626,tentar,to try,63
+627,teria,would have,63
+628,tirar,"to take off, to remove",63
+629,tua,"your (informal, fem.)",63
+630,amo,"I love; master",63
+631,aqueles,"those (over there, masc.)",64
+632,assunto,"subject, matter",64
+633,central,central,64
+634,comum,common,64
+635,conseguir,"to manage, to get",64
+636,decisão,decision,64
+637,devem,"must, should (they)",64
+638,faça,"do, make (command/subjunctive)",64
+639,houve,"there was, there were",64
+640,maiores,"bigger, biggest (plural)",64
+641,querem,want (they),65
+642,sentido,"sense, meaning; direction",65
+643,sexo,sex,65
+644,tecnologia,technology,65
+645,texto,text,65
+646,época,"time, era, season",65
+647,arte,art,65
+648,artigo,article,65
+649,casos,cases,65
+650,comunidade,community,65
+651,criar,"to create; to raise",66
+652,igreja,church,66
+653,longe,far,66
+654,prova,"proof; test, exam",66
+655,sentir,to feel,66
+656,vontade,"will, desire",66
+657,acima,above,66
+658,atual,"current, present",66
+659,civil,"civil; civilian",66
+660,colocar,"to put, to place",66
+661,errado,wrong,67
+662,existem,"exist, there are",67
+663,incluindo,including,67
+664,livros,books,67
+665,obra,"work (of art); building work",67
+666,olhar,"to look; gaze",67
+667,perder,"to lose, to miss",67
+668,página,page,67
+669,somente,only,67
+670,usando,"using, wearing",67
+671,abaixo,"below, down",68
+672,conhecer,"to know (people, places), to meet",68
+673,dizendo,saying,68
+674,gosta,likes,68
+675,mostrar,to show,68
+676,participação,participation,68
+677,pedir,"to ask for, to order",68
+678,posição,position,68
+679,possui,"has, owns",68
+680,sabia,knew,68
+681,serviços,services,69
+682,super,super,69
+683,áreas,areas,69
+684,achei,"I thought; I found",69
+685,continuar,to continue,69
+686,defesa,defence,69
+687,deixou,"left, let",69
+688,faço,"I do, I make",69
+689,original,original,69
+690,pequeno,small (masc.),69
+691,simples,simple,70
+692,tive,I had,70
+693,versão,version,70
+694,vitória,victory,70
+695,acontecer,to happen,70
+696,boca,mouth,70
+697,canal,"channel; canal",70
+698,comunicação,communication,70
+699,consegue,"manages, can",70
+700,contar,"to count, to tell",70
+701,feita,"done, made (fem.)",71
+702,ministério,ministry,71
+703,morrer,to die,71
+704,pegar,"to catch, to grab, to pick up",71
+705,pior,"worse, worst",71
+706,resultados,results,71
+707,terá,will have,71
+708,veio,came,71
+709,boas,good (fem. plural),71
+710,campanha,campaign,71
+711,chefe,"boss, chief",72
+712,comer,to eat,72
+713,conhecido,"known; acquaintance",72
+714,continua,continues,72
+715,câmara,"chamber; camera (Portugal)",72
+716,entender,to understand,72
+717,eventos,events,72
+718,mercado,market,72
+719,ministro,minister,72
+720,mãos,hands,72
+721,resposta,answer,73
+722,serão,will be (they),73
+723,sol,sun,73
+724,tornou,"became, made",73
+725,trata,"treats, deals with",73
+726,últimos,last (masc. plural),73
+727,busca,"search; seeks",73
+728,conseguiu,"managed, succeeded",73
+729,criação,creation,73
+730,dez,ten,73
+731,mostra,"shows; exhibition",74
+732,pequena,small (fem.),74
+733,pesquisa,"research, survey",74
+734,recursos,resources,74
+735,república,republic,74
+736,show,"show, concert; great! (Brazil)",74
+737,ti,you (after a preposition),74
+738,ambiente,"environment, atmosphere",74
+739,chama,"calls; flame",74
+740,chamada,"call; called (fem.)",74
+741,diversas,"various, several (fem.)",75
+742,dizem,say (they),75
+743,europa,Europe,75
+744,finalmente,finally,75
+745,ganhar,"to win, to earn",75
+746,morreu,died,75
+747,passo,"step; I pass",75
+748,político,"political; politician",75
+749,portanto,"therefore, so",75
+750,razão,reason,75
+751,rei,king,76
+752,santa,"saint, holy (fem.)",76
+753,sexta,"Friday; sixth (fem.)",76
+754,simplesmente,simply,76
+755,associação,association,76
+756,blog,blog,76
+757,casamento,"wedding, marriage",76
+758,começa,"begins, starts",76
+759,data,date,76
+760,exército,army,76
+761,hospital,hospital,77
+762,humanos,"humans, human",77
+763,interesse,interest,77
+764,locais,"places; local (plural)",77
+765,motivo,"reason, motive",77
+766,pagar,to pay,77
+767,realidade,reality,77
+768,rápido,"fast, quick",77
+769,serem,"to be (they; personal infinitive)",77
+770,tentando,trying,77
+771,tribunal,court,78
+772,união,union,78
+773,viagem,"trip, journey",78
+774,vir,to come,78
+775,alta,"tall, high (fem.)",78
+776,ambos,both,78
+777,aquilo,that (thing over there),78
+778,banco,"bank; bench",78
+779,condições,conditions,78
+780,conteúdo,content,78
+781,desses,of those (de + esses),79
+782,espera,"wait; waits, hopes",79
+783,jornal,newspaper,79
+784,mar,sea,79
+785,obras,"works; roadworks",79
+786,popular,popular,79
+787,porta,door,79
+788,praia,beach,79
+789,prisão,"prison; arrest",79
+790,responsável,"responsible; person in charge",79
+791,revista,magazine,80
+792,senhora,"madam, Mrs, lady",80
+793,tais,such (plural),80
+794,tema,"theme, topic",80
+795,acabar,"to finish, to end",80
+796,americano,American (masc.),80
+797,ataque,attack,80
+798,atualmente,"currently, nowadays",80
+799,autor,author,80
+800,clube,club,80
+801,curso,course,81
+802,diversos,"various, several (masc.)",81
+803,forças,"forces, strength",81
+804,fundo,"bottom, background; deep; fund",81
+805,jovens,young people,81
+806,levou,"took, carried",81
+807,liga,"league; calls, turns on",81
+808,presença,presence,81
+809,próxima,"next, near (fem.)",81
+810,rádio,radio,81
+811,sete,seven,82
+812,tornar,"to make, to become",82
+813,trás,"back, behind",82
+814,tá,"OK; is (spoken form of está)",82
+815,verde,green,82
+816,branco,white (masc.),82
+817,brasileiros,Brazilians,82
+818,comida,food,82
+819,especialmente,especially,82
+820,experiência,"experience; experiment",82
+821,fase,"phase, stage",83
+822,importantes,important (plural),83
+823,leva,"takes, carries",83
+824,modelo,model,83
+825,natal,Christmas,83
+826,nota,"note; grade",83
+827,opinião,opinion,83
+828,oportunidade,opportunity,83
+829,ouro,gold,83
+830,projetos,projects,83
+831,pé,foot,84
+832,semanas,weeks,84
+833,sábado,Saturday,84
+834,termos,terms,84
+835,umas,"some, a few (fem.)",84
+836,bairro,neighbourhood,84
+837,chamar,to call,84
+838,costa,coast,84
+839,crime,crime,84
+840,código,code,84
+841,diretor,"director, headteacher",85
+842,domingo,Sunday,85
+843,encontra,"finds, meets",85
+844,esperar,"to wait, to hope",85
+845,estudos,studies,85
+846,falou,"spoke; OK, bye (Brazil)",85
+847,fonte,"source; fountain; font",85
+848,graças,thanks (to),85
+849,importa,"matters; imports",85
+850,instituto,institute,85
+851,mortos,dead (plural),86
+852,notícias,news,86
+853,recebeu,received,86
+854,redes,"networks, nets",86
+855,tempos,times,86
+856,tinham,had (they),86
+857,altura,"height; time, moment",86
+858,armas,weapons,86
+859,ações,"actions; shares (stock)",86
+860,banda,band,86
+861,companhia,company,87
+862,dando,giving,87
+863,dessas,of those (de + essas),87
+864,dormir,to sleep,87
+865,economia,economy,87
+866,fiquei,"I stayed, I became",87
+867,fizeram,"did, made (they)",87
+868,gostaria,would like,87
+869,imagens,images,87
+870,jogar,"to play (games); to throw",87
+871,liberdade,freedom,88
+872,possa,"can, may (subjunctive)",88
+873,receber,to receive,88
+874,sabem,know (they),88
+875,sejam,"be (they, subjunctive)",88
+876,seleção,"selection; national team",88
+877,superior,"superior, upper, higher",88
+878,tivesse,had (subjunctive),88
+879,velho,old (masc.),88
+880,atividades,activities,88
+881,aumento,"increase, raise",89
+882,cabelo,hair,89
+883,café,"coffee; café",89
+884,cultural,cultural,89
+885,desculpa,"sorry; excuse",89
+886,dor,pain,89
+887,ensino,"teaching, education",89
+888,escolha,choice,89
+889,faculdade,"college, faculty",89
+890,fogo,fire,89
+891,irmã,sister,90
+892,juntos,together,90
+893,pensando,thinking,90
+894,podia,could,90
+895,poucos,few (masc.),90
+896,primeiros,first (masc. plural),90
+897,profissional,professional,90
+898,prêmio,"prize, award",90
+899,reais,"real (plural); reais (currency)",90
+900,relações,"relations, relationships",90
+901,sorte,luck,91
+902,televisão,television,91
+903,comissão,"commission, committee",91
+904,diferença,difference,91
+905,digital,"digital; fingerprint",91
+906,direção,"direction; steering; management",91
+907,entrada,"entrance; ticket; starter",91
+908,estilo,style,91
+909,formação,"training, formation",91
+910,globo,globe,91
+911,humano,human,92
+912,indo,going,92
+913,lembra,"remembers; reminds",92
+914,líder,leader,92
+915,massa,"pasta; dough; mass",92
+916,missão,mission,92
+917,monte,"heap, pile; mount",92
+918,municipal,municipal,92
+919,médico,"doctor; medical",92
+920,negócio,"business, deal; thing",92
+921,normal,normal,93
+922,partes,parts,93
+923,pensa,thinks,93
+924,quarta,"Wednesday; fourth (fem.)",93
+925,resto,"rest, remainder",93
+926,título,title,93
+927,visita,"visit; visitor",93
+928,votos,"votes; vows, wishes",93
+929,zona,"zone, area; mess",93
+930,animais,animals,93
+931,aprender,to learn,94
+932,cama,bed,94
+933,certa,"right; certain (fem.)",94
+934,conhecimento,knowledge,94
+935,estudo,"study; I study",94
+936,filmes,films,94
+937,interior,"interior, inside; countryside",94
+938,licença,"licence, permission; ""com licença"" = excuse me",94
+939,linda,beautiful (fem.),94
+940,mente,"mind; lies (tells untruths)",94
+941,mudança,"change; house move",95
+942,município,municipality,95
+943,média,average,95
+944,médio,"medium, middle",95
+945,negócios,"business, deals",95
+946,preço,price,95
+947,qualidade,quality,95
+948,sai,"leaves, goes out",95
+949,acredita,believes,95
+950,aniversário,"birthday, anniversary",95
+951,celular,mobile phone (Brazil),96
+952,conversa,conversation,96
+953,corte,"cut; court",96
+954,delas,"their, theirs (fem.)",96
+955,escrever,to write,96
+956,esposa,wife,96
+957,ilha,island,96
+958,marca,"brand, mark",96
+959,medida,"measure, measurement",96
+960,menina,girl,96
+961,metade,half,97
+962,natural,natural,97
+963,perfil,profile,97
+964,portuguesa,Portuguese (fem.),97
+965,preso,"stuck; arrested; prisoner",97
+966,querer,to want,97
+967,usuários,users (Brazil),97
+968,verão,"summer; will see (they)",97
+969,apresenta,"presents, introduces",97
+970,contrário,"opposite, contrary",97
+971,esquerda,left,98
+972,ganhou,"won, earned",98
+973,incrível,incredible,98
+974,menor,"smaller, smallest; minor",98
+975,natureza,nature,98
+976,perdeu,"lost, missed",98
+977,saiu,"left, went out",98
+978,sente,feels,98
+979,visão,"vision, sight",98
+980,abrir,to open,98
+981,alunos,"students, pupils",99
+982,capacidade,"capacity, ability",99
+983,capaz,"capable, able",99
+984,carta,"letter; card",99
+985,cedo,early,99
+986,conjunto,"set, group; joint",99
+987,deixe,"leave, let (command/subjunctive)",99
+988,fome,hunger,99
+989,inclusive,"including; even",99
+990,lembrar,"to remember, to remind",99
+991,lembro,I remember,100
+992,leste,"east; you read (past)",100
+993,lugares,"places; seats",100
+994,matar,to kill,100
+995,meia,"half (fem.); sock",100
+996,parque,park,100
+997,proposta,"proposal, offer",100
+998,reunião,meeting,100
+999,sonho,"dream; I dream",100
+1000,transporte,transport,100
+1001,voltou,"returned, came back",101
+1002,achar,"to think; to find",101
+1003,conhece,"knows (people, places)",101
+1004,contas,"accounts, bills; sums",101
+1005,cor,colour,101
+1006,culpa,"blame, guilt, fault",101
+1007,dado,"given; die (dice); piece of data",101
+1008,departamento,department,101
+1009,dólares,dollars,101
+1010,eleições,elections,101
+1011,emprego,"job, employment",102
+1012,escolas,schools,102
+1013,escreveu,wrote,102
+1014,estrutura,structure,102
+1015,exatamente,exactly,102
+1016,fico,"I stay, I become",102
+1017,formas,"forms, ways",102
+1018,importância,importance,102
+1019,interessante,interesting,102
+1020,nomes,names,102
+1021,operação,operation,103
+1022,origem,origin,103
+1023,provavelmente,probably,103
+1024,risco,"risk; scratch",103
+1025,santo,"saint, holy (masc.)",103
+1026,suficiente,"enough, sufficient",103
+1027,temporada,season,103
+1028,trabalhos,"works, jobs",103
+1029,usado,"used; second-hand",103
+1030,beleza,"beauty; great! (Brazil)",103
+1031,cabo,"cable; handle; cape; corporal",104
+1032,esperando,"waiting, hoping",104
+1033,esteja,"be (subjunctive, temporary state)",104
+1034,lhes,"to them, to you (plural)",104
+1035,morto,dead,104
+1036,músicas,songs,104
+1037,necessidade,"need, necessity",104
+1038,oito,eight,104
+1039,queremos,we want,104
+1040,quinta,"Thursday; fifth (fem.); farm (Portugal)",104
+1041,século,century,105
+1042,usa,"uses, wears",105
+1043,vive,lives,105
+1044,acaba,"ends, finishes",105
+1045,americana,American (fem.),105
+1046,americanos,Americans,105
+1047,amiga,friend (fem.),105
+1048,anterior,previous,105
+1049,belo,beautiful (masc.),105
+1050,cinema,cinema,105
+1051,classe,class,106
+1052,começo,"beginning; I begin",106
+1053,criado,"created; raised; servant",106
+1054,entrevista,interview,106
+1055,estação,"station; season",106
+1056,fé,faith,106
+1057,histórias,stories,106
+1058,material,material,106
+1059,momentos,moments,106
+1060,mudou,"changed, moved",106
+1061,necessário,necessary,107
+1062,passando,passing,107
+1063,pedido,"request, order",107
+1064,perfeito,perfect (masc.),107
+1065,porra,"damn, fuck (vulgar)",107
+1066,prática,"practice; practical",107
+1067,realizado,"carried out; fulfilled",107
+1068,sangue,blood,107
+1069,sede,"thirst; headquarters",107
+1070,seguida,"followed; ""em seguida"" = next",107
+1071,som,sound,108
+1072,administração,administration,108
+1073,azul,blue,108
+1074,carreira,career,108
+1075,casas,"houses; marries",108
+1076,cena,scene,108
+1077,chão,"floor, ground",108
+1078,completamente,completely,108
+1079,cuidado,"care; careful!",108
+1080,escrito,written,108
+1081,esteve,was (temporary state),109
+1082,função,"function, role",109
+1083,membro,"member; limb",109
+1084,participar,to take part,109
+1085,precisam,need (they),109
+1086,pressão,pressure,109
+1087,procura,"looks for; demand",109
+1088,programas,programmes,109
+1089,publicado,published,109
+1090,torna,"makes, becomes",109
+1091,totalmente,totally,110
+1092,andar,"to walk; floor (storey)",110
+1093,contato,contact,110
+1094,crescimento,growth,110
+1095,crise,crisis,110
+1096,céu,"sky, heaven",110
+1097,direita,right (side),110
+1098,entretanto,"however; meanwhile",110
+1099,evitar,to avoid,110
+1100,guarda,"guard; keeps",110
+1101,histórico,"historic; record, history",111
+1102,indústria,industry,111
+1103,pro,"for the, to the (spoken: para + o)",111
+1104,produtos,products,111
+1105,professores,teachers,111
+1106,proteção,protection,111
+1107,saiba,know (subjunctive/command),111
+1108,segue,follows,111
+1109,sinal,"sign, signal",111
+1110,sozinho,alone (masc.),111
+1111,tipos,types,112
+1112,traz,brings,112
+1113,unidade,"unit, unity",112
+1114,vila,"town, village",112
+1115,áfrica,Africa,112
+1116,aula,"lesson, class",112
+1117,conversar,"to talk, to chat",112
+1118,deputado,member of parliament,112
+1119,desejo,"desire, wish; I wish",112
+1120,diante,"in front of, faced with",112
+1121,espírito,spirit,113
+1122,estrada,road,113
+1123,festival,festival,113
+1124,geração,generation,113
+1125,governador,governor,113
+1126,imprensa,press (media),113
+1127,marido,husband,113
+1128,olá,hello,113
+1129,rosto,face,113
+1130,ruim,bad (Brazil),113
+1131,saída,"exit, way out",114
+1132,tiveram,had (they),114
+1133,triste,sad,114
+1134,acreditar,to believe,114
+1135,alma,soul,114
+1136,artistas,artists,114
+1137,bons,good (masc. plural),114
+1138,caixa,"box; cash desk; cashier",114
+1139,erro,"mistake, error",114
+1140,esperança,hope,114
+1141,estadual,state (adj.),115
+1142,famílias,families,115
+1143,garota,girl (Brazil),115
+1144,igual,"equal, the same",115
+1145,lançamento,"launch, release",115
+1146,lindo,beautiful (masc.),115
+1147,militares,"military (plural), soldiers",115
+1148,mudanças,changes,115
+1149,pensei,I thought,115
+1150,políticas,"policies; political (fem.)",115
+1151,políticos,"politicians; political",116
+1152,praça,square (in a town),116
+1153,propriedade,property,116
+1154,pré,"pre-, before",116
+1155,rainha,queen,116
+1156,rock,rock (music),116
+1157,terceiro,third (masc.),116
+1158,território,territory,116
+1159,tiver,have (future subjunctive),116
+1160,vidas,lives,116
+1161,acontecendo,happening,117
+1162,antigo,"old, ancient, former",117
+1163,basta,"is enough; enough!",117
+1164,bola,ball,117
+1165,casal,couple,117
+1166,congresso,"congress, conference",117
+1167,estiver,"be (future subjunctive, temporary)",117
+1168,estranho,"strange; stranger",117
+1169,general,general (military),117
+1170,hotel,hotel,117
+1171,impossível,impossible,118
+1172,infelizmente,unfortunately,118
+1173,inteiro,"whole, entire",118
+1174,leve,"light (weight); take (command)",118
+1175,lixo,"rubbish, bin",118
+1176,longa,long (fem.),118
+1177,matéria,"matter; school subject; news story",118
+1178,memória,memory,118
+1179,metros,metres,118
+1180,olho,"eye; I look",118
+1181,pediu,"asked for, ordered",119
+1182,penso,"I think; plaster (Portugal)",119
+1183,preto,black (masc.),119
+1184,quis,wanted,119
+1185,regras,rules,119
+1186,relatório,report,119
+1187,responsabilidade,responsibility,119
+1188,telefone,telephone,119
+1189,tenham,"have (they, subjunctive)",119
+1190,tom,"tone, shade",119
+1191,trazer,to bring,120
+1192,troca,"exchange, swap",120
+1193,verdadeiro,"true, real (masc.)",120
+1194,ônibus,bus (Brazil),120
+1195,abertura,opening,120
+1196,análise,analysis,120
+1197,breve,"brief; soon",120
+1198,chance,chance,120
+1199,ciência,science,120
+1200,comentários,comments,120
+1201,considerado,considered,121
+1202,contudo,however,121
+1203,cá,here,121
+1204,destino,"destination, fate",121
+1205,disponível,available,121
+1206,doença,"illness, disease",121
+1207,efeito,effect,121
+1208,global,global,121
+1209,independente,independent,121
+1210,investigação,investigation,121
+1211,iria,would go,122
+1212,jogador,player,122
+1213,loja,shop,122
+1214,notícia,piece of news,122
+1215,números,numbers,122
+1216,perguntas,questions,122
+1217,planeta,planet,122
+1218,planos,plans,122
+1219,precisamos,we need,122
+1220,pronto,"ready; right, done",122
+1221,questões,"issues, questions",123
+1222,tamanho,size,123
+1223,tratamento,treatment,123
+1224,vice,"vice-, deputy",123
+1225,aberto,open (masc.),123
+1226,acidente,accident,123
+1227,agência,"agency, branch",123
+1228,aparece,"appears, shows up",123
+1229,candidato,candidate,123
+1230,conhecida,known (fem.),123
+1231,conheço,"I know (people, places)",124
+1232,cristo,Christ,124
+1233,entrou,"entered, went in",124
+1234,escolher,to choose,124
+1235,francês,"French; Frenchman",124
+1236,lidar,to deal (with),124
+1237,normalmente,"normally, usually",124
+1238,parabéns,"congratulations; happy birthday",124
+1239,permite,allows,124
+1240,peça,"piece, part; play (theatre); ask (command)",124
+1241,policial,"police officer (Brazil); police (adj.)",125
+1242,públicos,public (masc. plural),125
+1243,rapidamente,quickly,125
+1244,reino,kingdom,125
+1245,sistemas,systems,125
+1246,vendo,"seeing; I sell",125
+1247,ato,act,125
+1248,bonito,"beautiful, handsome",125
+1249,categoria,category,125
+1250,chave,key,125
+1251,computador,computer,126
+1252,digo,I say,126
+1253,distância,distance,126
+1254,episódio,episode,126
+1255,espécie,"species; kind",126
+1256,gerais,general (plural),126
+1257,irmãos,"brothers, siblings",126
+1258,minas,mines,126
+1259,parceria,partnership,126
+1260,passada,"last, past (fem.); stride",126
+1261,prefeito,mayor (Brazil),127
+1262,pós,"post-, after",127
+1263,realizada,"carried out (fem.); fulfilled",127
+1264,redor,"""ao redor"" = around",127
+1265,trabalhadores,workers,127
+1266,vermelho,red (masc.),127
+1267,vindo,"coming; come",127
+1268,votação,"vote, voting",127
+1269,vídeos,videos,127
+1270,vítima,victim,127
+1271,últimas,"last, latest (fem. plural)",128
+1272,baixa,"low, short (fem.); drop",128
+1273,carnaval,carnival,128
+1274,comercial,commercial,128
+1275,constituição,constitution,128
+1276,contrato,contract,128
+1277,documentos,documents,128
+1278,dúvida,"doubt, question",128
+1279,ficam,"stay, become (they)",128
+1280,fontes,"sources; fountains",128
+1281,jogadores,players,129
+1282,juiz,"judge; referee",129
+1283,meninas,girls,129
+1284,mesa,table,129
+1285,mesmos,same (masc. plural),129
+1286,naquele,in that (em + aquele),129
+1287,negro,black (masc.),129
+1288,participantes,participants,129
+1289,profissionais,professionals,129
+1290,quantidade,"quantity, amount",129
+1291,roupa,clothes,130
+1292,solução,solution,130
+1293,web,web (internet),130
+1294,advogado,lawyer,130
+1295,afirma,"states, claims",130
+1296,afirmou,"stated, claimed",130
+1297,alvo,target,130
+1298,banho,"bath, shower",130
+1299,batalha,battle,130
+1300,campos,fields,130
+1301,combate,"combat, fight",131
+1302,comércio,"trade, commerce; shops",131
+1303,contou,"told, counted",131
+1304,daí,"from there; hence",131
+1305,destes,of these (de + estes),131
+1306,drogas,drugs,131
+1307,dê,give (subjunctive/command),131
+1308,enorme,huge,131
+1309,entra,"enters, comes in",131
+1310,estudantes,students,131
+1311,face,face,132
+1312,falei,I spoke,132
+1313,ficando,"staying, becoming",132
+1314,fique,stay (subjunctive/command),132
+1315,física,"physics; physical (fem.)",132
+1316,graça,"grace; charm; ""de graça"" = free",132
+1317,instituições,institutions,132
+1318,particular,"private, particular",132
+1319,partida,"departure; match, game",132
+1320,poderá,"will be able to, may",132
+1321,provas,"proof, tests",133
+1322,regiões,regions,133
+1323,ruas,streets,133
+1324,seguro,"safe, secure; insurance",133
+1325,silêncio,silence,133
+1326,teste,test,133
+1327,técnico,"technical; technician; coach (Brazil)",133
+1328,violência,violence,133
+1329,voto,vote,133
+1330,ótimo,"great, excellent (masc.)",133
+1331,adoro,"I love, I adore",134
+1332,apresentar,"to present, to introduce",134
+1333,aulas,"lessons, classes",134
+1334,auto,"self-, auto-; car",134
+1335,cheio,full (masc.),134
+1336,comando,command,134
+1337,decidiu,decided,134
+1338,deixando,"leaving, letting",134
+1339,destaque,"highlight, prominence",134
+1340,entendo,I understand,134
+1341,fazia,"did, used to do",135
+1342,frio,cold,135
+1343,ideias,ideas,135
+1344,ligação,"connection; phone call",135
+1345,mata,"kills; forest",135
+1346,menino,boy,135
+1347,motivos,reasons,135
+1348,nisso,in that (em + isso),135
+1349,obter,"to get, to obtain",135
+1350,oficiais,"official (plural); officers",135
+1351,procurar,to look for,136
+1352,proteger,to protect,136
+1353,públicas,public (fem. plural),136
+1354,referência,reference,136
+1355,serra,"mountain range; saw",136
+1356,solo,"soil; solo",136
+1357,tradicional,traditional,136
+1358,valores,values,136
+1359,ama,loves,136
+1360,artista,artist,136
+1361,assistir,"to watch, to attend",137
+1362,atividade,activity,137
+1363,bonita,"beautiful, pretty",137
+1364,cargo,"position, post",137
+1365,carros,cars,137
+1366,dança,dance,137
+1367,descobrir,"to discover, to find out",137
+1368,explicar,to explain,137
+1369,feitas,"done, made (fem. plural)",137
+1370,horário,"timetable, schedule",137
+1371,internacionais,international (plural),138
+1372,parada,"stop; stopped (fem.)",138
+1373,medidas,"measures, measurements",138
+1374,mestre,master,138
+1375,padrão,"standard, pattern",138
+1376,prazer,"pleasure; nice to meet you",138
+1377,prefeitura,city hall (Brazil),138
+1378,reforma,"reform, renovation; retirement (Portugal)",138
+1379,representa,represents,138
+1380,resolver,"to solve, to sort out",138
+1381,roupas,clothes,139
+1382,tanta,so much (fem.),139
+1383,tiro,"shot; I take off",139
+1384,trabalha,works,139
+1385,velocidade,speed,139
+1386,aquelas,"those (over there, fem.)",139
+1387,buscar,"to fetch, to look for",139
+1388,consegui,I managed,139
+1389,deputados,members of parliament,139
+1390,diretamente,directly,139
+1391,diário,"daily; diary",140
+1392,existência,existence,140
+1393,explica,explains,140
+1394,foco,focus,140
+1395,geralmente,generally,140
+1396,humana,human (fem.),140
+1397,jardim,garden,140
+1398,link,link,140
+1399,melhorar,to improve,140
+1400,nasceu,was born,140
+1401,nove,nine,141
+1402,opção,option,141
+1403,passagem,"passage; ticket (Brazil)",141
+1404,perceber,"to notice; to understand (Portugal)",141
+1405,personagem,character (in a story),141
+1406,príncipe,prince,141
+1407,puta,whore (vulgar),141
+1408,regime,"regime; diet",141
+1409,regional,regional,141
+1410,responder,to answer,141
+1411,sonhos,dreams,142
+1412,sozinha,alone (fem.),142
+1413,terras,lands,142
+1414,torno,"""em torno de"" = around",142
+1415,trabalhando,working,142
+1416,vim,I came,142
+1417,viva,"alive (fem.); hurray!",142
+1418,vá,go (subjunctive/command),142
+1419,afinal,after all,142
+1420,alegre,"cheerful, happy",142
+1421,aproximadamente,approximately,143
+1422,beber,to drink,143
+1423,cair,to fall,143
+1424,campeonato,championship,143
+1425,chegando,arriving,143
+1426,clima,"climate; mood",143
+1427,completa,complete (fem.),143
+1428,conceito,concept,143
+1429,crítica,"criticism, review",143
+1430,daquele,of that (de + aquele),143
+1431,detalhes,details,144
+1432,doce,"sweet; dessert",144
+1433,efeitos,effects,144
+1434,espanhol,"Spanish; Spaniard",144
+1435,famoso,famous,144
+1436,funciona,"works, functions",144
+1437,fundação,foundation,144
+1438,gay,gay,144
+1439,jornalista,journalist,144
+1440,lançou,"launched, threw",144
+1441,médicos,"doctors; medical",145
+1442,mídia,media (Brazil),145
+1443,nacionais,national (plural),145
+1444,nações,nations,145
+1445,pequenos,small (masc. plural),145
+1446,perda,loss,145
+1447,peso,weight,145
+1448,presentes,"presents, gifts; present (plural)",145
+1449,rosa,"pink; rose",145
+1450,segundos,seconds,145
+1451,termo,term,146
+1452,usuário,user (Brazil),146
+1453,venha,come (subjunctive/command),146
+1454,antiga,"old, ancient, former (fem.)",146
+1455,anunciou,announced,146
+1456,apareceu,"appeared, showed up",146
+1457,artigos,articles,146
+1458,aumentar,to increase,146
+1459,bebê,baby (Brazil spelling),146
+1460,branca,white (fem.),146
+1461,chuva,rain,147
+1462,compra,"purchase; buys",147
+1463,conforme,"according to, as",147
+1464,criada,"created (fem.); maid",147
+1465,devia,"should; owed",147
+1466,escritor,writer,147
+1467,fronteira,border,147
+1468,funcionários,"employees, staff",147
+1469,férias,holidays,147
+1470,garantir,"to guarantee, to ensure",147
+1471,lançado,"launched, released",148
+1472,literatura,literature,148
+1473,madeira,wood,148
+1474,máximo,maximum,148
+1475,nele,"in him, in it",148
+1476,padre,priest,148
+1477,pede,"asks for, orders",148
+1478,pobre,poor,148
+1479,possibilidade,possibility,148
+1480,próprios,own (masc. plural),148
+1481,publicação,"publication, post",149
+1482,quente,hot,149
+1483,recentemente,recently,149
+1484,sabemos,we know,149
+1485,secretário,secretary,149
+1486,taxa,"rate, fee",149
+1487,teatro,theatre,149
+1488,terça,Tuesday,149
+1489,universo,universe,149
+1490,usada,"used (fem.); second-hand",149
+1491,álbum,album,150
+1492,acabei,"I finished; ""acabei de"" = I have just",150
+1493,aeroporto,airport,150
+1494,caiu,fell,150
+1495,calma,"calm; calm down!",150
+1496,certamente,certainly,150
+1497,construir,to build,150
+1498,coragem,courage,150
+1499,correr,to run,150
+1500,criou,created,150
+1501,cruz,cross,151
+1502,câncer,cancer (Brazil),151
+1503,dei,I gave,151
+1504,elementos,elements,151
+1505,engraçado,funny,151
+1506,expressão,expression,151
+1507,fortes,strong (plural),151
+1508,gênero,"gender, genre",151
+1509,haver,"to exist, there to be",151
+1510,piada,joke,151
+1511,leis,laws,152
+1512,li,I read (past),152
+1513,lua,moon,152
+1514,milhares,thousands,152
+1515,plataforma,platform,152
+1516,próximos,"next, near (masc. plural)",152
+1517,queda,"fall, drop",152
+1518,realizar,"to carry out, to achieve",152
+1519,relacionamento,relationship,152
+1520,resistência,"resistance, stamina",152
+1521,revolução,revolution,153
+1522,seguintes,following (plural),153
+1523,setor,sector,153
+1524,sexual,sexual,153
+1525,velha,old (fem.),153
+1526,agentes,agents,153
+1527,campeão,champion,153
+1528,candidatos,candidates,153
+1529,começaram,began (they),153
+1530,contexto,context,153
+1531,cujo,whose (masc.),154
+1532,dentre,"among, from among",154
+1533,desafio,challenge,154
+1534,dão,give (they),154
+1535,eleitoral,electoral,154
+1536,eleição,election,154
+1537,escritório,office,154
+1538,estará,will be (temporary state),154
+1539,identidade,"identity; ID",154
+1540,imediatamente,immediately,154
+1541,louco,crazy (masc.),155
+1542,mensagens,messages,155
+1543,oeste,west,155
+1544,passaram,"passed, spent (they)",155
+1545,pedra,stone,155
+1546,pele,skin,155
+1547,pequenas,small (fem. plural),155
+1548,software,software,155
+1549,surpresa,surprise,155
+1550,tenta,tries,155
+1551,tentativa,attempt,156
+1552,teoria,theory,156
+1553,terceira,third (fem.),156
+1554,tocar,"to touch; to play (an instrument)",156
+1555,técnica,"technique; technical (fem.)",156
+1556,academia,"gym (Brazil); academy",156
+1557,características,"characteristics, features",156
+1558,ciências,sciences,156
+1559,competição,competition,156
+1560,comportamento,behaviour,156
+1561,consciência,"conscience, awareness",157
+1562,direto,"direct, straight",157
+1563,entende,understands,157
+1564,especiais,special (plural),157
+1565,esquecer,to forget,157
+1566,exterior,"outside; abroad",157
+1567,fãs,fans,157
+1568,gestão,management,157
+1569,gostei,I liked,157
+1570,inclui,includes,157
+1571,influência,influence,158
+1572,naturais,natural (plural),158
+1573,oh,oh,158
+1574,operações,operations,158
+1575,orgulho,pride,158
+1576,portal,"portal, gateway",158
+1577,primeiras,first (fem. plural),158
+1578,promoção,"promotion; special offer",158
+1579,prédio,building,158
+1580,quê,what (at end of sentence),158
+1581,temas,"themes, topics",159
+1582,verdadeira,"true, real (fem.)",159
+1583,vergonha,"shame, embarrassment",159
+1584,visitar,to visit,159
+1585,aberta,open (fem.),159
+1586,aceitar,to accept,159
+1587,alegria,joy,159
+1588,animal,animal,159
+1589,apresentação,presentation,159
+1590,autoridade,authority,159
+1591,carne,"meat; flesh",160
+1592,clara,"clear, light (fem.); egg white",160
+1593,clique,click,160
+1594,confiança,"trust, confidence",160
+1595,corrida,"race, run",160
+1596,cuidar,to take care,160
+1597,distribuição,distribution,160
+1598,dito,said,160
+1599,jamais,never,160
+1600,leite,milk,160
+1601,levando,"taking, carrying",161
+1602,movimentos,movements,161
+1603,ocorreu,occurred,161
+1604,olhando,looking,161
+1605,paulista,from São Paulo state,161
+1606,pedindo,asking for,161
+1607,pensamento,thought,161
+1608,personagens,characters (in a story),161
+1609,policiais,police officers (Brazil),161
+1610,possuem,"have, own (they)",161
+1611,posto,"post, station; put",162
+1612,religião,religion,162
+1613,rico,rich,162
+1614,sentimentos,feelings,162
+1615,tantas,so many (fem.),162
+1616,times,teams (Brazil),162
+1617,tratar,"to treat, to deal with",162
+1618,unidades,units,162
+1619,veículos,vehicles,162
+1620,assuntos,"subjects, matters",162
+1621,autores,authors,163
+1622,banheiro,bathroom (Brazil),163
+1623,caras,"faces; guys (Brazil); expensive",163
+1624,chamou,called,163
+1625,contigo,with you (informal),163
+1626,costas,back (body),163
+1627,cozinha,"kitchen; cooks",163
+1628,encontrado,found,163
+1629,escrita,"writing; written (fem.)",163
+1630,feitos,"done, made (masc. plural); feats",163
+1631,flores,flowers,164
+1632,floresta,forest,164
+1633,gol,"goal (football, Brazil)",164
+1634,golpe,"blow; coup; scam",164
+1635,gás,gas,164
+1636,impacto,impact,164
+1637,julgamento,"trial, judgement",164
+1638,ligar,"to call; to turn on; to connect",164
+1639,lutar,to fight,164
+1640,mandar,"to send; to order",164
+1641,marco,"milestone, landmark",165
+1642,moral,"moral; morale",165
+1643,professora,teacher (fem.),165
+1644,pés,feet,165
+1645,recebe,receives,165
+1646,reconhecimento,recognition,165
+1647,seguindo,following,165
+1648,serve,"serves; fits",165
+1649,terem,"to have (they; personal infinitive)",165
+1650,venda,"sale; blindfold",165
+1651,volume,volume,166
+1652,acham,"think; find (they)",166
+1653,alimentos,"food, foodstuffs",166
+1654,capitão,captain,166
+1655,cartão,card,166
+1656,cheia,"full (fem.); flood",166
+1657,comecei,I began,166
+1658,cuja,whose (fem.),166
+1659,custo,cost,166
+1660,distrito,district,166
+1661,década,decade,167
+1662,econômica,economic (fem.),167
+1663,enviar,to send,167
+1664,equipa,team (Portugal),167
+1665,estádio,stadium,167
+1666,facto,fact (Portugal),167
+1667,faixa,"strip, lane; track; belt (martial arts)",167
+1668,ganha,"wins, earns",167
+1669,linguagem,"language (style, code)",167
+1670,matemática,mathematics,167
+1671,meios,"means, media; halves",168
+1672,máquina,machine,168
+1673,namorado,boyfriend,168
+1674,ouvi,I heard,168
+1675,palco,stage,168
+1676,parecer,"to seem; expert opinion",168
+1677,peças,"pieces, parts; plays",168
+1678,prazo,"deadline, time limit",168
+1679,princesa,princess,168
+1680,processos,"processes; lawsuits",168
+1681,sensação,"feeling, sensation",169
+1682,vítimas,victims,169
+1683,ótima,"great, excellent (fem.)",169
+1684,abre,opens,169
+1685,aparecer,"to appear, to show up",169
+1686,assassinato,murder,169
+1687,assembleia,assembly,169
+1688,bater,"to hit, to knock",169
+1689,bilhões,billions (Brazil),169
+1690,comuns,common (plural),169
+1691,depende,depends,170
+1692,devemos,"we must, we should; we owe",170
+1693,domínio,"domain; command, mastery",170
+1694,estrelas,stars,170
+1695,ficaram,"stayed, became (they)",170
+1696,humor,"humour, mood",170
+1697,iniciativa,initiative,170
+1698,leia,read (subjunctive/command),170
+1699,limites,limits,170
+1700,linhas,lines,170
+1701,maravilhoso,wonderful,171
+1702,mato,"I kill; bush, undergrowth",171
+1703,museu,museum,171
+1704,namorada,girlfriend,171
+1705,nascimento,birth,171
+1706,oferecer,to offer,171
+1707,possam,"can, may (they, subjunctive)",171
+1708,procurando,looking for,171
+1709,programação,"programming; schedule",171
+1710,páginas,pages,171
+1711,sessão,"session; screening",172
+1712,soldados,soldiers,172
+1713,terminar,"to finish; to break up",172
+1714,vencer,"to win, to beat; to expire",172
+1715,agente,agent,172
+1716,almoço,lunch,172
+1717,ambiental,environmental,172
+1718,bela,beautiful (fem.),172
+1719,cadeia,"chain; jail",172
+1720,calor,heat,172
+1721,capa,"cover; cape",173
+1722,cenas,scenes,173
+1723,chegada,arrival,173
+1724,crimes,crimes,173
+1725,curta,"short (fem.); short film",173
+1726,discurso,speech,173
+1727,estudar,to study,173
+1728,homenagem,"tribute, homage",173
+1729,mandou,"sent; ordered",173
+1730,mantém,"keeps, maintains",173
+1731,mapa,map,174
+1732,medicina,medicine (the field),174
+1733,merece,deserves,174
+1734,ocorre,occurs,174
+1735,pessoais,personal (plural),174
+1736,ponte,bridge,174
+1737,portas,doors,174
+1738,produto,product,174
+1739,promover,to promote,174
+1740,quantos,how many (masc.),174
+1741,reação,reaction,175
+1742,salvar,to save,175
+1743,sentimento,feeling,175
+1744,tentou,tried,175
+1745,textos,texts,175
+1746,toma,"takes; drinks; here you go",175
+1747,tornando,"making, becoming",175
+1748,trouxe,brought,175
+1749,autoridades,authorities,175
+1750,avenida,avenue,175
+1751,comentário,comment,176
+1752,concurso,"contest; public-sector exam",176
+1753,contém,contains,176
+1754,desenho,"drawing; design; cartoon",176
+1755,divulgação,"publicity, disclosure",176
+1756,dou,I give,176
+1757,enfim,"finally; anyway",176
+1758,estaria,would be (temporary state),176
+1759,exposição,"exhibition; exposure",176
+1760,ferramentas,tools,176
+1761,formato,"format, shape",177
+1762,fotografia,"photography, photograph",177
+1763,gostar,to like,177
+1764,inicial,initial,177
+1765,instituição,institution,177
+1766,intenção,intention,177
+1767,milhão,million,177
+1768,municípios,municipalities,177
+1769,notas,"notes; grades; banknotes",177
+1770,organizações,organisations,177
+1771,passei,"I passed, I spent",178
+1772,perguntar,to ask (a question),178
+1773,perigo,danger,178
+1774,pista,"clue; track, lane; runway",178
+1775,potencial,potential,178
+1776,princípio,"principle; beginning",178
+1777,raiva,"anger; rabies",178
+1778,sites,websites,178
+1779,sítio,"place (Portugal); small farm (Brazil)",178
+1780,tantos,so many (masc.),178
+1781,vender,to sell,179
+1782,apartamento,"flat, apartment",179
+1783,arma,weapon,179
+1784,cenário,"scenery, setting; scenario",179
+1785,clientes,customers,179
+1786,complexo,complex,179
+1787,conferência,conference,179
+1788,confira,check (command),179
+1789,deram,gave (they),179
+1790,discutir,"to discuss, to argue",179
+1791,dom,"gift, talent; Dom (title)",180
+1792,erros,mistakes,180
+1793,esforço,effort,180
+1794,europeia,European (fem.),180
+1795,excelente,excellent,180
+1796,falam,speak (they),180
+1797,faria,"would do, would make",180
+1798,figura,figure,180
+1799,folha,"leaf; sheet (of paper)",180
+1800,habitantes,inhabitants,180
+1801,infância,childhood,181
+1802,mau,bad (masc.),181
+1803,naquela,in that (em + aquela),181
+1804,nela,"in her, in it",181
+1805,oferece,offers,181
+1806,precisar,to need,181
+1807,pão,bread,181
+1808,querido,"dear, darling (masc.)",181
+1809,reserva,"reservation, reserve",181
+1810,respostas,answers,181
+1811,russo,Russian,182
+1812,segura,"safe (fem.); holds",182
+1813,sinais,"signs, signals",182
+1814,socorro,"help!; aid",182
+1815,tela,"screen; canvas",182
+1816,tira,"takes off, removes; strip",182
+1817,vento,wind,182
+1818,anti,anti-,182
+1819,arquivos,"files; archives",182
+1820,atitude,attitude,182
+1821,baseado,"based; joint (slang)",183
+1822,bateria,"battery; drums",183
+1823,casar,to marry,183
+1824,chegaram,arrived (they),183
+1825,cobertura,"coverage; topping; penthouse",183
+1826,completo,complete (masc.),183
+1827,corpos,bodies,183
+1828,crescer,to grow,183
+1829,críticas,"criticisms, reviews",183
+1830,declaração,"statement, declaration",183
+1831,destas,of these (de + estas),184
+1832,diga,say (subjunctive/command),184
+1833,discussão,"discussion, argument",184
+1834,documento,document,184
+1835,dono,owner,184
+1836,emergência,emergency,184
+1837,encontram,"find, meet (they)",184
+1838,estrela,star,184
+1839,experiências,"experiences; experiments",184
+1840,extremamente,extremely,184
+1841,fechar,to close,185
+1842,fundamental,fundamental,185
+1843,independência,independence,185
+1844,leão,lion,185
+1845,localização,location,185
+1846,mínimo,minimum,185
+1847,negra,black (fem.),185
+1848,perdi,"I lost, I missed",185
+1849,pesquisas,"research, surveys",185
+1850,poderiam,"could, might (they)",185
+1851,presidência,presidency,186
+1852,preços,prices,186
+1853,quadro,"picture, painting; board; frame",186
+1854,quantas,how many (fem.),186
+1855,raio,"ray; lightning; radius",186
+1856,refere,refers,186
+1857,rica,rich (fem.),186
+1858,senado,senate,186
+1859,senador,senator,186
+1860,transmissão,"broadcast, transmission",186
+1861,viajar,to travel,187
+1862,apresentou,"presented, introduced",187
+1863,audiência,"audience; hearing",187
+1864,níveis,levels,187
+1865,moda,fashion,187
+1866,conseguem,"manage, can (they)",187
+1867,defender,to defend,187
+1868,desempenho,performance,187
+1869,dizia,"said, used to say",187
+1870,encontrou,"found, met",187
+1871,engenharia,engineering,188
+1872,fomos,"we went; we were",188
+1873,grau,degree,188
+1874,inferno,hell,188
+1875,morta,dead (fem.),188
+1876,musical,musical,188
+1877,odeio,I hate,188
+1878,parede,wall,188
+1879,perfeita,perfect (fem.),188
+1880,posse,possession,188
+1881,poucas,few (fem.),189
+1882,propósito,purpose,189
+1883,registro,"record, registration (Brazil)",189
+1884,servir,to serve,189
+1885,toque,"touch; ringtone",189
+1886,viram,"saw; turn (they)",189
+1887,vos,"you, to you (plural)",189
+1888,zero,zero,189
+1889,ódio,hatred,189
+1890,anda,"walks; come on!",189
+1891,artes,arts,190
+1892,ataques,attacks,190
+1893,comandante,commander,190
+1894,começando,"beginning, starting",190
+1895,culturais,cultural (plural),190
+1896,decisões,decisions,190
+1897,decreto,decree,190
+1898,dificuldades,difficulties,190
+1899,disponíveis,available (plural),190
+1900,disseram,said (they),190
+1901,divisão,division,191
+1902,décadas,decades,191
+1903,eleito,elected,191
+1904,entendi,"I understood, got it",191
+1905,esporte,sport (Brazil),191
+1906,falo,I speak,191
+1907,fortaleza,"fortress; strength",191
+1908,garoto,boy (Brazil),191
+1909,guia,guide,191
+1910,jantar,"dinner; to have dinner",191
+1911,leitura,reading,192
+1912,mora,"lives, resides",192
+1913,mostrou,showed,192
+1914,onda,wave,192
+1915,par,"pair; even (number)",192
+1916,perdido,lost,192
+1917,permitir,to allow,192
+1918,poderes,powers,192
+1919,praticamente,practically,192
+1920,próprias,own (fem. plural),192
+1921,publicada,published (fem.),193
+1922,pudesse,could (subjunctive),193
+1923,recente,recent,193
+1924,responsáveis,"responsible (plural); those in charge",193
+1925,rural,rural,193
+1926,senti,I felt,193
+1927,seriam,would be (they),193
+1928,terminou,"finished, ended",193
+1929,treinamento,training (Brazil),193
+1930,águas,waters,193
+1931,és,"you are (informal, permanent)",194
+1932,agricultura,agriculture,194
+1933,ameaça,"threat; threatens",194
+1934,bar,bar,194
+1935,canto,"corner; singing; I sing",194
+1936,cheiro,smell,194
+1937,cliente,customer,194
+1938,coleção,collection,194
+1939,coloca,"puts, places",194
+1940,condição,condition,194
+1941,cores,colours,195
+1942,dada,given (fem.),195
+1943,dúvidas,"doubts, questions",195
+1944,econômico,"economic, economical",195
+1945,fatos,"facts (Brazil); suits (Portugal)",195
+1946,ferro,iron,195
+1947,frase,"sentence, phrase",195
+1948,grave,"serious, severe",195
+1949,honra,honour,195
+1950,humanidade,humanity,195
+1951,indivíduos,individuals,196
+1952,inteira,"whole, entire (fem.)",196
+1953,juro,"I swear; interest (finance)",196
+1954,juventude,youth,196
+1955,legislação,legislation,196
+1956,liderança,leadership,196
+1957,localizado,located,196
+1958,materiais,materials,196
+1959,minuto,minute,196
+1960,modelos,models,196
+1961,novela,soap opera,197
+1962,paga,pays,197
+1963,parecem,"seem, look like (they)",197
+1964,produzir,to produce,197
+1965,província,province,197
+1966,publicou,published,197
+1967,retorno,return,197
+1968,sabendo,knowing,197
+1969,seres,beings,197
+1970,tomou,"took; drank",197
+1971,tradição,tradition,198
+1972,utilizado,used,198
+1973,visitantes,visitors,198
+1974,vêm,come (they),198
+1975,árvores,trees,198
+1976,anteriormente,previously,198
+1977,bandeira,flag,198
+1978,bolsa,"handbag; scholarship; stock exchange",198
+1979,braço,arm,198
+1980,camisa,shirt,198
+1981,conflito,conflict,199
+1982,consumo,consumption,199
+1983,corrupção,corruption,199
+1984,curto,"short (masc.); I like, I enjoy (Brazil)",199
+1985,devo,"I must, I should; I owe",199
+1986,disputa,"dispute, contest",199
+1987,dupla,"pair, duo; double (fem.)",199
+1988,executivo,executive,199
+1989,exemplos,examples,199
+1990,felicidade,happiness,199
+1991,felizes,happy (plural),200
+1992,fins,"ends; purposes",200
+1993,fossem,"were; went (they, subjunctive)",200
+1994,funções,"functions, roles",200
+1995,haverá,there will be,200
+1996,infantil,"children's; childish",200
+1997,invés,"""ao invés de"" = instead of",200
+1998,letras,"letters; lyrics",200
+1999,línguas,"languages, tongues",200
+2000,menores,"smaller, smallest (plural); minors",200
